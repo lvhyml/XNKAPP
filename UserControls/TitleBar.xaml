@@ -1,0 +1,162 @@
+﻿<UserControl x:Class="XNKApp.UserControls.TitleBar"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:XNKApp.UserControls"
+             mc:Ignorable="d" 
+             d:DesignHeight="56" MinWidth="1280">
+    <Canvas Name="cvHeader"
+            Grid.Row="0"
+            Width="{Binding ActualWidth, ElementName=MainScreen}"
+            Background="#FFFFFF"
+            MouseLeftButtonDown="cvHeader_MouseLeftButtonDown">
+        <StackPanel Orientation="Horizontal">
+            <Image Canvas.Top="13"
+                   Canvas.Bottom="10"
+                   Width="123"
+                   Height="55"
+                   Source="pack://application:,,,/Images/logo.png" />
+            <TextBlock Margin="5 0 0 0"
+                       FontSize="16"
+                       FontFamily="Inter"
+                       Width="120"
+                       Height="25"
+                       FontWeight="Bold"
+                       Text="For Exporter" />
+        </StackPanel>
+        <StackPanel Canvas.Left="326"
+                    Orientation="Horizontal">
+            <Image Canvas.Top="28"
+                   Canvas.Left="311"
+                   Width="19.3"
+                   Height="21.07"
+                   Source="pack://application:,,,/Images/Line 1.png" />
+            <StackPanel Width="1"
+                        Height="56"
+                        Background="#FFFFFF" />
+            <Button Name="main_Search"
+                    Width="128"
+                    Height="56"
+                    Background="#FFFFFF"
+                    Click="main_Search_Click"
+                    Style="{StaticResource ButtonStyle_HeaderMenu}"
+                    ToolTip="Search">
+                <Button.Content>
+                    <StackPanel HorizontalAlignment="Center"
+                                VerticalAlignment="Center">
+                        <TextBlock FontFamily="Inter"
+                                   FontStyle="Normal"
+                                   Name="tabSearch"
+                                   Text="Tra Cứu"
+                                   FontSize="22"
+                                   VerticalAlignment="Top"></TextBlock>
+                    </StackPanel>
+                </Button.Content>
+            </Button>
+            <StackPanel Width="1"
+                        Height="56"
+                        Background="#FFFFFF" />
+            <Button Name="main_Price"
+                    Width="128"
+                    Height="56"
+                    Background="#FFFFFF"
+                    Click="main_Price_Click"
+                    Style="{StaticResource ButtonStyle_HeaderMenu}"
+                    ToolTip="Search">
+                <Button.Content>
+                    <StackPanel HorizontalAlignment="Center"
+                                VerticalAlignment="Center">
+                        <TextBlock FontFamily="Inter"
+                                   FontStyle="Normal"
+                                   Name="tabPrice"
+                                   Text="Tính Chi Phí"
+                                   FontSize="22"
+                                   VerticalAlignment="Top"></TextBlock>
+                    </StackPanel>
+                </Button.Content>
+            </Button>
+            <StackPanel Width="1"
+                        Height="56"
+                        Background="#FFFFFF" />
+            <Button Name="main_bService"
+                    Width="128"
+                    Height="56"
+                    Background="#FFFFFF"
+                    Click="main_bService_Click"
+                    Style="{StaticResource ButtonStyle_HeaderMenu}"
+                    ToolTip="Search">
+                <Button.Content>
+                    <StackPanel HorizontalAlignment="Center"
+                                VerticalAlignment="Center">
+                        <TextBlock FontFamily="Inter"
+                                   FontStyle="Normal"
+                                   Name="tabService"
+                                   Text="Dịch vụ"
+                                   FontSize="22"
+                                   VerticalAlignment="Top"></TextBlock>
+                    </StackPanel>
+                </Button.Content>
+            </Button>
+
+        </StackPanel>
+
+        <StackPanel Canvas.Right="0"
+                    Width="250"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Center"
+                    Orientation="Horizontal">
+            <Button Name="main_btnFullScreen"
+                    Width="56"
+                    Height="56"
+                    Background="#FFFFFF"
+                    Margin="10,0,0,0"
+                    Style="{StaticResource ButtonStyleNotRadius_Square}"
+                    Click="main_btnFullScreen_Click">
+                <Image Width="23"
+                       Height="23"
+                       Source="pack://application:,,,/Images/fullscreen-double.png" />
+            </Button>
+            <Button x:Name="btnMinimize"
+                    Width="56"
+                    Background="#FFFFFF"
+                    Height="56"
+                    Style="{StaticResource ButtonStyleNotRadius_Square}"
+                    Click="btnMinimize_Click">
+                <Image Width="24"
+                       Height="24"
+                       Source="pack://application:,,,/Images/minimize.png" />
+            </Button>
+            <Button x:Name="btnRestore"
+                    Background="#FFFFFF"
+                    Width="56"
+                    Height="56"
+                    Style="{StaticResource ButtonStyleNotRadius_Square}"
+                    Click="btnRestore_Click">
+                <Image Width="24"
+                       Height="24"
+                       Source="pack://application:,,,/Images/restoreDown.png" />
+            </Button>
+            <Button x:Name="btnMaximize"
+                    Width="56"
+                    Background="#FFFFFF"
+                    Height="56"
+                    Style="{StaticResource ButtonStyleNotRadius_Square}"
+                    Click="btnMaximize_Click"
+                    Visibility="Collapsed">
+                <Image Width="24"
+                       Height="24"
+                       Source="pack://application:,,,/Images/maximize.png" />
+            </Button>
+            <Button Width="56"
+                    Background="#FFFFFF"
+                    Height="56"
+                    Style="{StaticResource ButtonStyleNotRadius_Square}"
+                    Click="Button_Click">
+                <Image Width="24"
+                       Height="24"
+                       Source="pack://application:,,,/Images/close24px.png" />
+            </Button>
+        </StackPanel>
+    </Canvas>
+</UserControl>
