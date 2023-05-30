@@ -33,3 +33,9 @@ C:\Software\NIW\Project_XNK\XNKApp\obj\Debug\XNKApp.csproj.CopyComplete
 C:\Software\NIW\Project_XNK\XNKApp\obj\Debug\XNKApp.exe
 C:\Software\NIW\Project_XNK\XNKApp\obj\Debug\XNKApp.pdb
 C:\Software\NIW\Project_XNK\XNKApp\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Software\NIW\Project_XNK\XNKApp\bin\Debug\Newtonsoft.Json.dll
+C:\Software\NIW\Project_XNK\XNKApp\bin\Debug\Newtonsoft.Json.xml
+C:\Software\NIW\Project_XNK\XNKApp\obj\Debug\Views\ContactCardView.g.cs
+C:\Software\NIW\Project_XNK\XNKApp\obj\Debug\Views\ProductCardView.g.cs
+C:\Software\NIW\Project_XNK\XNKApp\obj\Debug\Views\ContactCardView.baml
+C:\Software\NIW\Project_XNK\XNKApp\obj\Debug\Views\ProductCardView.baml

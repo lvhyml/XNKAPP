@@ -13,6 +13,8 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using XNKApp.Models;
+using XNKApp.Utils;
 
 namespace XNKApp
 {
@@ -24,6 +26,12 @@ namespace XNKApp
         public MainWindow()
         {
             InitializeComponent();
+            //var obj = new Dictionary<string, string>
+            //        {
+            //           { "company", "CôNG TY TNHH CôNG NGHệ VậT LIệU XâY DựNG JINKA" }
+            //        };
+            //var list = HttpClientHelper<List<ContactCompanyModel>>.Post($"/mst/get_comapy/", obj);
+            //Console.WriteLine(list);
         }
         private void MetroWindow_MouseDown(object sender, MouseButtonEventArgs e)
         {

@@ -1,0 +1,53 @@
+﻿<UserControl x:Class="XNKApp.Views.ContactCardView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:XNKApp.Views"
+             mc:Ignorable="d"
+             Background="#FFFFFF"
+             MinHeight="171" MinWidth="295">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="2*" />
+        </Grid.ColumnDefinitions>
+        <Grid Grid.Column="0">
+            <StackPanel VerticalAlignment="Center">
+                <Image Grid.Row="0"
+                       Margin="5"
+                       Source="pack://application:,,,/Images/avatar.png"
+                       Stretch="None" />
+            </StackPanel>
+        </Grid>
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+            </Grid.RowDefinitions>
+            <TextBlock Grid.Row="0"
+                       x:Name="tb_username"
+                       Text="{Binding Nguoi_dai_dien}"
+                       FontSize="18"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left"
+                       FontStyle="Normal"
+                       Margin="5"
+                       TextWrapping="Wrap"
+                       FontFamily="Inter">
+            </TextBlock>
+            <TextBlock Grid.Row="1"
+                       x:Name="tb_phone"
+                       Text="{Binding So_dien_thoai}"
+                       FontSize="18"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left"
+                       FontStyle="Normal"
+                       Margin="5"
+                       TextWrapping="Wrap"
+                       FontFamily="Inter">
+            </TextBlock>
+        </Grid>
+    </Grid>
+</UserControl>

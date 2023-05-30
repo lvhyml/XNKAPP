@@ -8,15 +8,6 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("images/chartridge046_small.jpg")]
-[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("images/close24px.png")]
-[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("images/fullscreen-double.png")]
-[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("images/icon_search.png")]
-[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("images/icon_tab.png")]
-[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("images/line%201.png")]
-[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("images/logo.png")]
-[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("images/maximize.png")]
-[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("images/minimize.png")]
-[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("images/restoredown.png")]
+[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("images/image%2024.png")]
 
 
