@@ -1,0 +1,260 @@
+10:14:23.148:	showWarningNotification
+ User name or password is incorrect
+
+
+14:01:32.452:	showErrorNotification
+ Password does not macth
+
+
+15:08:32.325:	showWarningNotification
+ Tên đăng nhập không được để trống!
+
+
+15:09:23.622:	showWarningNotification
+ Tên đăng nhập không được để trống!
+
+
+15:10:47.424:	showWarningNotification
+ Tên đăng nhập không được để trống!
+
+
+15:11:22.913:	showWarningNotification
+ Email không đúng định dạng
+
+
+15:11:28.002:	showWarningNotification
+ Email không đúng định dạng
+
+
+15:27:12.055:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:27:16.304:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:27:21.802:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:27:28.162:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:28:18.551:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:28:47.271:	showWarningNotification
+ Tên đăng nhập không được để trống!
+
+
+15:28:52.847:	showWarningNotification
+ Email không đúng định dạng
+
+
+15:30:12.143:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:31:13.454:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:33:39.301:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:34:43.782:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:35:29.014:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:35:29.913:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:35:30.112:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:35:30.304:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:35:30.489:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:35:30.679:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:35:30.945:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:35:31.145:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:35:31.345:	showWarningNotification
+ The calling thread cannot access this object because a different thread owns it.
+
+
+15:36:30.901:	showWarningNotification
+ Tên đăng nhập không được để trống!
+
+
+15:36:39.495:	showWarningNotification
+ Email không đúng định dạng
+
+
+15:39:35.827:	showWarningNotification
+ Email này đã được đăng kí
+
+
+15:41:12.819:	showWarningNotification
+ Email này đã được đăng kí
+
+
+15:41:14.727:	showWarningNotification
+ Email này đã được đăng kí
+
+
+15:41:14.912:	showWarningNotification
+ Email này đã được đăng kí
+
+
+15:43:27.257:	showWarningNotification
+ Tên đăng nhập không được để trống!
+
+
+15:43:28.476:	showWarningNotification
+ Tên đăng nhập không được để trống!
+
+
+15:43:28.675:	showWarningNotification
+ Tên đăng nhập không được để trống!
+
+
+15:43:28.859:	showWarningNotification
+ Tên đăng nhập không được để trống!
+
+
+15:43:29.042:	showWarningNotification
+ Tên đăng nhập không được để trống!
+
+
+15:43:29.227:	showWarningNotification
+ Tên đăng nhập không được để trống!
+
+
+15:43:29.507:	showWarningNotification
+ Tên đăng nhập không được để trống!
+
+
+15:43:36.019:	showWarningNotification
+ Tên đăng nhập không được để trống!
+
+
+15:44:34.004:	showWarningNotification
+ Tên đăng nhập không được để trống!
+
+
+15:44:51.043:	showWarningNotification
+ Tên đăng nhập không được để trống!
+
+
+15:44:57.074:	showWarningNotification
+ Mật khẩu không khớp
+
+
+15:45:16.622:	showWarningNotification
+ Email này đã được đăng kí
+
+
+15:45:18.618:	showWarningNotification
+ Email này đã được đăng kí
+
+
+17:09:48.163:	showWarningNotification
+ Mật khẩu không được để trống!
+
+
+17:10:57.053:	showWarningNotification
+ Nhập lại mật khẩu không được để trống!
+
+
+17:10:59.993:	showWarningNotification
+ Nhập lại mật khẩu không được để trống!
+
+
+17:11:05.944:	showWarningNotification
+ Nhập lại mật khẩu không được để trống!
+
+
+17:13:00.297:	showWarningNotification
+ Mật khẩu không được để trống!
+
+
+17:13:06.489:	showWarningNotification
+ Mật khẩu mới cannot be blank!
+
+
+17:13:21.447:	showWarningNotification
+ Mật khẩu mới không được để trống!
+
+
+17:13:29.238:	showWarningNotification
+ Nhập lại mật khẩu không được để trống!
+
+
+17:13:42.000:	showWarningNotification
+ Mật khẩu không đúng
+
+
+17:14:15.771:	showWarningNotification
+ Mật khẩu không đúng
+
+
+17:15:34.038:	showWarningNotification
+ Mật khẩu không đúng
+
+
+17:22:39.361:	showWarningNotification
+ Mật khẩu không khớp
+
+
+17:30:01.902:	showWarningNotification
+ Mật khẩu không khớp
+
+
+17:30:12.356:	showWarningNotification
+ Mật khẩu không khớp
+
+
+17:30:16.912:	showWarningNotification
+ Mật khẩu không khớp
+
+
+17:30:35.659:	showWarningNotification
+ Mật khẩu không khớp
+
+
+17:33:42.437:	showWarningNotification
+ Mật khẩu không khớp
+
+
+17:33:58.498:	showWarningNotification
+ Mật khẩu không khớp
+
+
+17:34:44.386:	showWarningNotification
+ Mật khẩu không khớp
+
+

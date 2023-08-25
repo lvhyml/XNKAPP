@@ -60,13 +60,13 @@
     <Style TargetType="{x:Type Button}"
            x:Key="ActiveButton">
         <Setter Property="Background"
-                Value="#283038" />
+                Value="#76828B" />
         <Setter Property="TextBlock.TextAlignment"
                 Value="Center" />
         <Setter Property="FontSize"
                 Value="15" />
         <Setter Property="Foreground"
-                Value="White" />
+                Value="Black" />
         <Setter Property="BorderThickness"
                 Value="0" />
         <Setter Property="Template">
@@ -339,6 +339,68 @@
         </Setter>
     </Style>
 
+    <Style x:Key="ButtonStyle_ItemControl"
+           TargetType="{x:Type Button}">
+        <Setter Property="FontFamily"
+                Value="Roboto" />
+        <Setter Property="FontSize"
+                Value="15" />
+        <Setter Property="SnapsToDevicePixels"
+                Value="True" />
+        <Setter Property="Foreground"
+                Value="#76828B" />
+        <Setter Property="HorizontalAlignment"
+                Value="Center" />
+        <Setter Property="VerticalAlignment"
+                Value="Center" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type Button}">
+                    <Border x:Name="Border"
+                            Background="{TemplateBinding Background}"
+                            Cursor="Hand">
+                        <ContentPresenter Margin="0 0 0 0"
+                                          Content="{TemplateBinding Content}" />
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver"
+                                 Value="True">
+                            <Setter TargetName="Border"
+                                    Property="Background"
+                                    Value="#1293F6" />
+                            <Setter Property="Foreground"
+                                    Value="#5B5B5B" />
+                        </Trigger>
+                        <Trigger Property="IsPressed"
+                                 Value="True">
+                            <Setter TargetName="Border"
+                                    Property="Background"
+                                    Value="#1293F6" />
+                            <Setter Property="Foreground"
+                                    Value="#5B5B5B" />
+                        </Trigger>
+                        <Trigger Property="IsFocused"
+                                 Value="True">
+                            <Setter TargetName="Border"
+                                    Property="Background"
+                                    Value="#1293F6" />
+                            <Setter Property="Foreground"
+                                    Value="#5B5B5B" />
+                        </Trigger>
+                        <Trigger Property="IsDefault"
+                                 Value="True">
+                            <Setter TargetName="Border"
+                                    Property="Background"
+                                    Value="#1B2027" />
+                            <Setter Property="Foreground"
+                                    Value="#76828B" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
     <Style x:Key="ButtonStyle_LeftMenu"
            TargetType="{x:Type Button}">
         <Setter Property="FontFamily"
@@ -385,7 +447,7 @@
         <Setter Property="SnapsToDevicePixels"
                 Value="True" />
         <Setter Property="Background"
-                Value="#1B2027" />
+                Value="#FFFFFF" />
         <Setter Property="HorizontalAlignment"
                 Value="Center" />
         <Setter Property="VerticalAlignment"
@@ -394,7 +456,7 @@
             <Setter.Value>
                 <ControlTemplate TargetType="{x:Type Button}">
                     <Border x:Name="Border"
-                            Background="{TemplateBinding Background}"
+                            Background="#FFFFFF"
                             Cursor="Hand"
                             CornerRadius="8">
                         <ContentPresenter Content="{TemplateBinding Content}" />
@@ -404,13 +466,13 @@
                                  Value="True">
                             <Setter TargetName="Border"
                                     Property="Background"
-                                    Value="#283038" />
+                                    Value="#1293F6" />
                         </Trigger>
                         <Trigger Property="IsPressed"
                                  Value="True">
                             <Setter TargetName="Border"
                                     Property="Background"
-                                    Value="#283038" />
+                                    Value="#1293F6" />
                         </Trigger>
                     </ControlTemplate.Triggers>
                 </ControlTemplate>
@@ -707,7 +769,7 @@
         <Setter Property="SnapsToDevicePixels"
                 Value="True" />
         <Setter Property="Background"
-                Value="#1B2027" />
+                Value="#ffffff" />
         <Setter Property="Template">
             <Setter.Value>
                 <ControlTemplate TargetType="{x:Type Button}">
@@ -720,12 +782,12 @@
                         <Trigger Property="IsMouseOver"
                                  Value="True">
                             <Setter Property="Background"
-                                    Value="#283038" />
+                                    Value="#FEFAFA" />
                         </Trigger>
                         <Trigger Property="IsPressed"
                                  Value="True">
                             <Setter Property="Background"
-                                    Value="#283038" />
+                                    Value="#FEFAFA" />
                         </Trigger>
                     </ControlTemplate.Triggers>
                 </ControlTemplate>

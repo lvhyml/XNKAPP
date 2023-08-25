@@ -8,8 +8,9 @@
                        mc:Ignorable="d"
                        xmlns:cuc="clr-namespace:XNKApp.UserControls"
                        MinWidth="1280"
+                       xmlns:loading="clr-namespace:LoadingIndicators.WPF;assembly=LoadingIndicators.WPF"
                        MinHeight="720"
-                       Background="#000"
+                       Background="#a1a1a1"
                        BorderBrush="Transparent"
                        BorderThickness="0"
                        Closing="MetroWindow_Closing"
@@ -21,6 +22,7 @@
                        WindowStartupLocation="CenterScreen"
                        WindowState="Maximized"
                        TitleBarHeight="0"
+                       Loaded="MetroWindow_Loaded"
                        WindowStyle="None"
                        Closed="MetroWindow_Closed"
                        MouseDown="MetroWindow_MouseDown"
@@ -31,19 +33,62 @@
         <Grid x:Name="MainScreen">
             <Grid.RowDefinitions>
                 <RowDefinition Height="61" />
+                <RowDefinition Height="1" />
                 <RowDefinition Height="*" />
             </Grid.RowDefinitions>
 
             <cuc:TitleBar x:Name="TitleBar"
                           Grid.Row="0"
                           Visibility="Visible" />
+            <StackPanel Height="1"
+                        Background="Black"
+                        Grid.Row="1">
 
-            <Grid Grid.Row="1">
+            </StackPanel>
+
+            <Grid Grid.Row="2">
                 <cuc:SearchTab x:Name="SearchTab"
                                Grid.Column="0"
                                Visibility="Visible" />
+                <cuc:CostCalculatingTab x:Name="CostCalculatingTab"
+                                        Grid.Column="0"
+                                        Visibility="Hidden" />
+
+                <cuc:ServiceTab x:Name="ServiceTab"
+                                Grid.Column="0"
+                                Visibility="Hidden" />
+
+                <cuc:ProductTab x:Name="ProductTab"
+                                Grid.Column="0"
+                                Visibility="Hidden" />
+                
+                <cuc:AdministrationTab x:Name="AdministrationTab"
+                                Grid.Column="0"
+                                Visibility="Hidden" />
+
+
+                <cuc:PersonProfileControl x:Name="PersonProfileTab"
+                                          Grid.Column="0"
+                                          Margin="5"
+                                          Visibility="Hidden" />
+                <cuc:CompanyProfileControl x:Name="CompanyProfileTab"
+                                           Grid.Column="0"
+                                           Margin="5"
+                                           Visibility="Hidden" />
+
             </Grid>
         </Grid>
+
+        <loading:LoadingIndicator VerticalAlignment="Center"
+                                  HorizontalAlignment="Center"
+                                  Width="56"
+                                  Height="56"
+                                  x:Name="BusyIndicator"
+                                  SpeedRatio="1"
+                                  Style="{DynamicResource LoadingIndicatorRingStyle}"
+                                  IsActive="False"
+                                  FocusVisualStyle="{x:Null}">
+        </loading:LoadingIndicator>
 
         <Border x:Name="opacityBackground"
                 Background="Black"

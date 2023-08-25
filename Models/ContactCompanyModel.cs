@@ -8,16 +8,20 @@ namespace XNKApp.Models
 {
     public class ContactCompanyModel
     {
-        public string Ten_cong_ty { get; set; }
-        public string Ten_quoc_te { get; set; }
-        public string Ten_viet_tat { get; set; }
-        public string Ma_so_thue { get; set; }
-        public string Dia_chi { get; set; }
-        public string Nguoi_dai_dien { get; set; }
-        public string So_dien_thoai { get; set; }
-        public string Ngay_hoat_dong { get; set; }
-        public string Quan_ly_thue { get; set; }
-        public string Loai_hinh_DN { get; set; }
-        public string Tinh_trang { get; set; }
+        public string id { get; set; }
+        public string ten_DN { get; set; }
+        public string ten_quoc_te { get; set; }
+        public string ma_so_thue { get; set; }
+        public string dia_chi { get; set; }
+        public string nguoi_dai_dien { get; set; }
+        public string dien_thoai { get; set; }
+        public string ngay_DK { get; set; }
+        public string nganh_nghe_chinh { get; set; }
+        public string tinh_trang_HD { get; set; }
+        public string sdt_khac { get; set; }
+        public string website { get; set; }
+        public string linkedin { get; set; }
+        public string so_giao_dich { get; set; }
+        public string ngay_giao_dich_gan_nhat { get; set; }
     }
 }

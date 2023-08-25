@@ -24,5 +24,10 @@ namespace XNKApp.Views
         {
             InitializeComponent();
         }
+
+        private void btnRegister_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
     }
 }

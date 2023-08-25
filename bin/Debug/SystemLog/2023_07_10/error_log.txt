@@ -1,0 +1,40 @@
+12:12:51.955:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+12:14:36.742:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+12:15:57.148:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+12:17:00.097:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+15:11:11.242:	showWarningNotification
+ Tên đăng nhập không được để trống!
+
+
+15:11:57.805:	showWarningNotification
+ Bạn là ai không được để trống!
+
+
+15:12:07.545:	showWarningNotification
+ Bạn là ai không được để trống!
+
+
+15:14:29.897:	showWarningNotification
+ Bạn là ai không được để trống!
+
+
+15:47:10.335:	showWarningNotification
+ Quốc gia không được để trống!
+
+
+15:50:12.754:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+

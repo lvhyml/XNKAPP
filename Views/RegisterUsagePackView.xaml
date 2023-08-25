@@ -1,0 +1,180 @@
+﻿<Controls:MetroWindow  xmlns:Controls="http://metro.mahapps.com/winfx/xaml/controls"
+                       x:Class="XNKApp.Views.RegisterUsagePackView"
+                       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                       xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                       xmlns:local="clr-namespace:XNKApp.Views"
+                       mc:Ignorable="d"
+                       SizeToContent="Height"
+                       WindowStyle="None"
+                       Background="#FFFFFF"
+                       BorderThickness="1 1 1 1"
+                       BorderBrush="Black"
+                       ResizeMode="NoResize"
+                       WindowStartupLocation="CenterScreen"
+                       TitleBarHeight="0"
+                       Loaded="MetroWindow_Loaded"
+                       Title="RegisterUsagePackView"
+                       Height="488"
+                       Width="1280">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="56"></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0">
+            <TextBlock VerticalAlignment="Center"
+                       Foreground="#2114BE"
+                       FontSize="18"
+                       Text="{DynamicResource NotiExtend}"
+                       HorizontalAlignment="Center">
+            </TextBlock>
+            <Border ClipToBounds="True"
+                    Width="56"
+                    Height="56"
+                    HorizontalAlignment="Right"
+                    CornerRadius="8 8 0 0"
+                    Background="#FFFFFF">
+                <Canvas x:Name="Header"
+                        Background="Transparent"
+                        Height="41"
+                        HorizontalAlignment="Right"
+                        VerticalAlignment="Center">
+
+                    <Button Canvas.Right="10"
+                            Canvas.Top="7"
+                            Style="{StaticResource ImageButtonStyle}"
+                            Click="CloseImageButton_Click">
+                        <Border Width="24"
+                                Height="24"
+                                CornerRadius="12"
+                                Background="#76828B">
+                            <StackPanel HorizontalAlignment="Center"
+                                        VerticalAlignment="Center">
+                                <Image Width="16"
+                                       Height="16"
+                                       Source="pack://application:,,,/Images/close24px.png" />
+                            </StackPanel>
+                        </Border>
+                    </Button>
+                </Canvas>
+            </Border>
+
+        </Grid>
+        <ScrollViewer Margin="10"
+                      Grid.Row="1"
+                      HorizontalScrollBarVisibility="Visible">
+            <ItemsControl x:Name="ic_usage_pack">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <VirtualizingStackPanel Orientation="Horizontal" />
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Border BorderThickness="1 1 1 1"
+                                Margin="0 0 10 10"
+                                BorderBrush="DarkBlue"
+                                Padding="10"
+                                CornerRadius="10">
+                            <Grid Width="312"
+                                  Height="343">
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="2*" />
+                                    <RowDefinition Height="*" />
+                                    <RowDefinition Height="*" />
+                                    <RowDefinition Height="*" />
+                                    <RowDefinition Height="*" />
+                                    <RowDefinition Height="2*" />
+                                </Grid.RowDefinitions>
+                                <TextBlock Grid.Row="0"
+                                           FontWeight="Bold"
+                                           FontSize="18"
+                                           HorizontalAlignment="Center"
+                                           VerticalAlignment="Center"
+                                           Text="{Binding Name}"></TextBlock>
+                                <StackPanel Orientation="Horizontal"
+                                            Margin="5"
+                                            Grid.Row="1">
+                                    <TextBlock FontSize="18"
+                                               HorizontalAlignment="Center"
+                                               VerticalAlignment="Center"
+                                               Text="{DynamicResource Time}"></TextBlock>
+                                    <TextBlock FontWeight="Bold"
+                                               FontSize="18"
+                                               Margin="5 0 0 0"
+                                               Text="{Binding Time}"
+                                               HorizontalAlignment="Center"
+                                               VerticalAlignment="Center"></TextBlock>
+                                </StackPanel>
+                                <StackPanel Orientation="Horizontal"
+                                            Margin="5"
+                                            Grid.Row="2">
+                                    <TextBlock FontSize="18"
+                                               HorizontalAlignment="Center"
+                                               VerticalAlignment="Center"
+                                               Text="{Binding Limited}"></TextBlock>
+                                </StackPanel>
+                                <StackPanel Orientation="Horizontal"
+                                            Margin="5"
+                                            Grid.Row="3">
+                                    <TextBlock FontSize="18"
+                                               HorizontalAlignment="Center"
+                                               VerticalAlignment="Center"
+                                               Text="{DynamicResource HSCodeAvailable}"></TextBlock>
+                                    <TextBlock FontWeight="Bold"
+                                               FontSize="18"
+                                               Margin="5 0 0 0"
+                                               Text="{Binding NumberHS}"
+                                               HorizontalAlignment="Center"
+                                               VerticalAlignment="Center"></TextBlock>
+                                </StackPanel>
+                                <StackPanel Orientation="Horizontal"
+                                            Margin="5"
+                                            Grid.Row="4">
+                                    <TextBlock FontSize="18"
+                                               HorizontalAlignment="Center"
+                                               VerticalAlignment="Center"
+                                               Text="{Binding Support}"></TextBlock>
+                                </StackPanel>
+                                <Button Name="btnRegister"
+                                        Grid.Row="5"
+                                        VerticalAlignment="Center"
+                                        HorizontalAlignment="Center"
+                                        Height="41"
+                                        Margin="5"
+                                        Width="180"
+                                        Background="#0D7ADE"
+                                        Click="btnRegister_Click"
+                                        Style="{StaticResource ButtonStyle_HeaderMenu}"
+                                        ToolTip="{DynamicResource Register}">
+                                    <Button.Resources>
+                                        <Style TargetType="{x:Type Border}">
+                                            <Setter Property="CornerRadius"
+                                                    Value="10" />
+                                            <Setter Property="BorderThickness"
+                                                    Value="1 1 1 1" />
+                                            <Setter Property="BorderBrush"
+                                                    Value="#0D7ADE" />
+                                        </Style>
+                                    </Button.Resources>
+                                    <Button.Content>
+                                        <TextBlock Text="{DynamicResource Register}"
+                                                   FontSize="14"
+                                                   HorizontalAlignment="Center"
+                                                   VerticalAlignment="Center"
+                                                   Foreground="White">
+                                        </TextBlock>
+                                    </Button.Content>
+                                </Button>
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+
+    </Grid>
+</Controls:MetroWindow>

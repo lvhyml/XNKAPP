@@ -1,0 +1,136 @@
+﻿<Page x:Class="XNKApp.Views.InfomationCompany"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:local="clr-namespace:XNKApp.Views"
+      mc:Ignorable="d"
+      Background="#FFFFFF"
+      d:DesignHeight="267"
+      d:DesignWidth="427"
+      Title="InfomationCompany">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid Grid.Row="0"
+              Margin="5">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="auto"></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Image Height="56"
+                   Grid.Column="0"
+                   Margin="5"
+                   Stretch="UniformToFill"
+                   Source="pack://application:,,,/Images/comapny.jpg"
+                   Width="72">
+            </Image>
+            <Grid Grid.Column="1"
+                  Margin="5">
+                <StackPanel Orientation="Vertical">
+                    <TextBlock Text="{Binding Ten_cong_ty}"
+                               FontWeight="Bold"
+                               TextWrapping="Wrap"
+                               MaxWidth="280"
+                               VerticalAlignment="Center"
+                               Margin="5 0 5 0"
+                               LineHeight="16.94"
+                               FontSize="16">
+                    </TextBlock>
+                    <TextBlock>
+                    </TextBlock>
+                </StackPanel>
+            </Grid>
+        </Grid>
+        <Grid Grid.Row="1"
+              Margin="5">
+            <TextBlock FontSize="12"
+                       Text="{Binding tagline}"
+                       VerticalAlignment="Center"
+                       TextWrapping="Wrap"
+                       MaxWidth="350"
+                       FontStyle="Italic"
+                       LineHeight="14.52"></TextBlock>
+        </Grid>
+        <Grid Grid.Row="2"
+              Margin="5">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition></RowDefinition>
+                    <RowDefinition></RowDefinition>
+                    <RowDefinition></RowDefinition>
+                    <RowDefinition></RowDefinition>
+                </Grid.RowDefinitions>
+
+                <TextBlock Text="Liên Hệ"
+                           Margin="5"
+                           Grid.Row="0"
+                           FontSize="14"
+                           FontWeight="Bold"></TextBlock>
+                <Grid Grid.Row="1">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="auto"></ColumnDefinition>
+                        <ColumnDefinition></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+                    <Image Source="pack://application:,,,/Images/phone.png"
+                           Grid.Column="0"
+                           Width="36"
+                           Stretch="None"
+                           Height="36"
+                           Margin="5">
+                    </Image>
+                    <TextBlock Text="{Binding So_dien_thoai}"
+                               Foreground="#0E4689"
+                               FontSize="14"
+                               FontWeight="Bold"
+                               LineHeight="16.94">
+                    </TextBlock>
+                </Grid>
+                <Grid Grid.Row="2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="auto"></ColumnDefinition>
+                        <ColumnDefinition></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+                    <Image Source="pack://application:,,,/Images/global.png"
+                           Grid.Column="0"
+                           Width="36"
+                           Stretch="None"
+                           Height="36"
+                           Margin="5">
+                    </Image>
+                    <TextBlock Text="{Binding url_website}"
+                               Foreground="#0E4689"
+                               FontSize="14"
+                               FontWeight="Bold"
+                               LineHeight="16.94">
+                        <Hyperlink NavigateUri="{Binding url_website}"></Hyperlink>
+                    </TextBlock>
+                </Grid>
+                <Grid Grid.Row="3">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="auto"></ColumnDefinition>
+                        <ColumnDefinition></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+                    <Image Source="pack://application:,,,/Images/global.png"
+                           Grid.Column="0"
+                           Width="36"
+                           Stretch="None"
+                           Height="36"
+                           Margin="5">
+                    </Image>
+                    <TextBlock Text="{Binding url_linkedin}"
+                               Foreground="#0E4689"
+                               FontSize="14"
+                               FontWeight="Bold"
+                               LineHeight="16.94">
+                        <Hyperlink NavigateUri="{Binding url_linkedin}"></Hyperlink>
+                    </TextBlock>
+                </Grid>
+            </Grid>
+        </Grid>
+    </Grid>
+</Page>

@@ -2,6 +2,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows;
@@ -9,6 +10,7 @@ using System.Windows.Controls;
 using System.Windows.Data;
 using System.Windows.Documents;
 using System.Windows.Input;
+using System.Windows.Interop;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
@@ -23,15 +25,17 @@ namespace XNKApp
     /// </summary>
     public partial class MainWindow : MetroWindow
     {
+        public bool isLogout { get; set; }
+
         public MainWindow()
         {
             InitializeComponent();
-            //var obj = new Dictionary<string, string>
-            //        {
-            //           { "company", "CôNG TY TNHH CôNG NGHệ VậT LIệU XâY DựNG JINKA" }
-            //        };
-            //var list = HttpClientHelper<List<ContactCompanyModel>>.Post($"/mst/get_comapy/", obj);
-            //Console.WriteLine(list);
+            isLogout = false;
+
+            this.TitleBar.MainWindow = this;
+            this.TitleBar.TitleBarModel.MainViewWindow = this;
+            this.ProductTab.TitleBar = this.TitleBar;
+            //this.PersonProfileTab.PersonProfileViewModel.MainWindow = this;
         }
         private void MetroWindow_MouseDown(object sender, MouseButtonEventArgs e)
         {
@@ -55,12 +59,20 @@ namespace XNKApp
 
         private void MetroWindow_Closing(object sender, System.ComponentModel.CancelEventArgs e)
         {
-
+    
         }
 
         private void MetroWindow_Closed(object sender, EventArgs e)
         {
+            if (!isLogout)
+            {
+                Environment.Exit(0);
+            }
+        }
 
+        private void MetroWindow_Loaded(object sender, RoutedEventArgs e)
+        {
+            Global.Printblock_Screen_Capture(this);
         }
     }
 }

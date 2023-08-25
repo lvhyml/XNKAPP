@@ -1,0 +1,32 @@
+08:15:14.742:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+08:35:20.615:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+08:40:17.405:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+08:53:56.286:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+09:11:37.628:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+09:24:54.748:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+10:18:30.790:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:35:16.603:	showErrorNotification
+ Chưa nhập thông tin!
+
+

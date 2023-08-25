@@ -1,0 +1,153 @@
+﻿<UserControl x:Class="XNKApp.UserControls.AdministrationTab"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:XNKApp.UserControls"
+             mc:Ignorable="d"
+             Background="#E3E3E3"
+             MinHeight="800"
+             MinWidth="1280">
+    <Border CornerRadius="5"
+            VerticalAlignment="Stretch"
+            Margin="10"
+            Background="#ffffff"
+            HorizontalAlignment="Stretch"
+            BorderThickness="1 1 1 1"
+            BorderBrush="Transparent">
+        <Grid>
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="56" />
+                    <RowDefinition Height="1" />
+                    <RowDefinition />
+                </Grid.RowDefinitions>
+                <Grid Grid.Row="0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="2*"></ColumnDefinition>
+                        <ColumnDefinition Width="2*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="2*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Grid.Column="0"
+                               Margin="20 0 0 0"
+                               VerticalAlignment="Center"
+                               FontSize="20"
+                               HorizontalAlignment="Center"
+                               Text="{DynamicResource ProfileID}"></TextBlock>
+
+                    <TextBlock Grid.Column="1"
+                               FontSize="20"
+                               Margin="20 0 0 0"
+                               VerticalAlignment="Center"
+                               HorizontalAlignment="Center"
+                               Text="{DynamicResource Email}"></TextBlock>
+
+                    <TextBlock Grid.Column="2"
+                               FontSize="20"
+                               Margin="20 0 0 0"
+                               VerticalAlignment="Center"
+                               HorizontalAlignment="Center"
+                               Text="{DynamicResource User}"></TextBlock>
+
+                    <TextBlock Grid.Column="3"
+                               FontSize="20"
+                               Margin="20 0 0 0"
+                               VerticalAlignment="Center"
+                               HorizontalAlignment="Center"
+                               Text="{DynamicResource TaxP}"></TextBlock>
+                    <TextBlock Grid.Column="4"
+                               FontSize="20"
+                               Margin="20 0 0 0"
+                               VerticalAlignment="Center"
+                               HorizontalAlignment="Center"
+                               Text="{DynamicResource DataRegister}"></TextBlock>
+                    <TextBlock Grid.Column="5"
+                               FontSize="20"
+                               Margin="20 0 0 0"
+                               VerticalAlignment="Center"
+                               HorizontalAlignment="Center"
+                               Text="{DynamicResource Activated}"></TextBlock>
+                </Grid>
+                <StackPanel Grid.Row="1"
+                            Background="Black">
+                </StackPanel>
+                <Grid Grid.Row="2">
+                    <ScrollViewer Grid.Row="0"
+                                  VerticalScrollBarVisibility="Visible">
+                        <ItemsControl x:Name="lv_list_user">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Grid>
+                                        <Grid.RowDefinitions>
+                                            <RowDefinition></RowDefinition>
+                                            <RowDefinition Height="1"></RowDefinition>
+                                        </Grid.RowDefinitions>
+                                        <Grid Grid.Row="0" Height="56">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                                <ColumnDefinition Width="2*"></ColumnDefinition>
+                                                <ColumnDefinition Width="2*"></ColumnDefinition>
+                                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                                <ColumnDefinition Width="2*"></ColumnDefinition>
+                                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                            </Grid.ColumnDefinitions>
+                                            <TextBlock Grid.Column="0"
+                                                       VerticalAlignment="Center"
+                                                       Foreground="#111111"
+                                                       FontSize="18"
+                                                       HorizontalAlignment="Center"
+                                                       Text="{Binding profile_id}"></TextBlock>
+
+                                            <TextBlock Grid.Column="1"
+                                                       Foreground="#111111"
+                                                       FontSize="18"
+                                                       VerticalAlignment="Center"
+                                                       HorizontalAlignment="Center"
+                                                       Text="{Binding email}"></TextBlock>
+
+                                            <TextBlock Grid.Column="2"
+                                                       FontSize="18"
+                                                       Foreground="#111111"
+                                                       VerticalAlignment="Center"
+                                                       HorizontalAlignment="Center"
+                                                       Text="{Binding username}"></TextBlock>
+
+                                            <TextBlock Grid.Column="3"
+                                                       FontSize="18"
+                                                       Foreground="#111111"
+                                                       Margin="20 0 0 0"
+                                                       VerticalAlignment="Center"
+                                                       HorizontalAlignment="Center"
+                                                       Text="{Binding tax}"></TextBlock>
+                                            
+                                            <TextBlock Grid.Column="4"
+                                                       FontSize="18"
+                                                       Margin="20 0 0 0"
+                                                       Foreground="#111111"
+                                                       VerticalAlignment="Center"
+                                                       HorizontalAlignment="Center"
+                                                       Text="{Binding created_account}"></TextBlock>
+                                            
+                                            <ToggleButton IsChecked="{Binding active}"
+                                                          Grid.Column="5"
+                                                          Click="ToggleButton_Click"
+                                                          Style="{StaticResource MaterialDesignSwitchSecondaryToggleButton}"
+                                                          ToolTip="MaterialDesignSwitchSecondaryToggleButton" />
+                                        </Grid>
+                                        <StackPanel Grid.Row="1"
+                                                    Background="Black" />
+                                    </Grid>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </ScrollViewer>
+
+                </Grid>
+            </Grid>
+        </Grid>
+    </Border>
+</UserControl>

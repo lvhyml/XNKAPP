@@ -1,0 +1,28 @@
+09:20:34.034:	showWarningNotification
+ Tài khoản hết lượt tra cứu. Liên hệ quản trị viên nâng cấp gói tài khoản để sử dụng thêm.
+
+
+09:20:39.369:	showWarningNotification
+ Tài khoản hết lượt tra cứu. Liên hệ quản trị viên nâng cấp gói tài khoản để sử dụng thêm.
+
+
+09:40:13.783:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+09:41:01.203:	showWarningNotification
+ Địa chỉ máy không hợp lệ.
+
+
+11:51:33.392:	showWarningNotification
+ Tài khoản hết lượt tra cứu. Liên hệ quản trị viên nâng cấp gói tài khoản để sử dụng thêm.
+
+
+15:58:14.677:	showWarningNotification
+ Tài khoản hết lượt tra cứu. Liên hệ quản trị viên nâng cấp gói tài khoản để sử dụng thêm.
+
+
+17:45:28.617:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+

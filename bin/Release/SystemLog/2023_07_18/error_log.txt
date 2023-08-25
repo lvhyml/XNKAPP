@@ -1,0 +1,6 @@
+12:11:28.737:	BUG -> : 
+ Exception of type 'System.Exception' was thrown. 
+    at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.SearchTab.Find_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\SearchTab.xaml.cs:line 1124
+
+

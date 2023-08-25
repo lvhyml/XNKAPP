@@ -1,0 +1,25 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <XmlDataProvider x:Key="LanguagesDatas"
+                     XPath="/LanguagesDatas/*">
+        <x:XData>
+            <LanguagesDatas xmlns="">
+                <LanguagesData Img="/Images/Vietnamese.png"
+                               Name="VN"
+                               Text="Vietnamese" />
+                <LanguagesData Img="/Images/usa.png"
+                               Name="EN"
+                               Text="English" />
+            </LanguagesDatas>
+        </x:XData>
+    </XmlDataProvider>
+    <DataTemplate x:Key="LanguageItemTemplate">
+        <StackPanel Orientation="Horizontal">
+            <Image Width="24"
+                   Height="24"
+                   Source="{Binding XPath=@Img}" />
+            <!-- Chỉ hiện ảnh, còn text thì hiện dưới dropdown, ở style ComboBoxItem_Lang -->
+            <!--<TextBlock Margin="8 0 0 0" VerticalAlignment="Center" Text="{Binding XPath=@Text}" Foreground="White" FontSize="15" FontFamily="Roboto"/>-->
+        </StackPanel>
+    </DataTemplate>
+</ResourceDictionary>

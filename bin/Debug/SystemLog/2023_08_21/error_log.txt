@@ -1,0 +1,8 @@
+16:34:08.277:	showErrorNotification
+ Thêm mới thất bại
+
+
+16:43:02.845:	showErrorNotification
+ Chưa nhập thông tin!
+
+

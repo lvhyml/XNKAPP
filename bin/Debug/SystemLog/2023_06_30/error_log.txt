@@ -1,0 +1,245 @@
+10:22:51.339:	showWarningNotification
+ System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at XNKApp.ViewModels.TitleBarModel..ctor() in C:\Software\NIW\Project_XNK\XNKApp\ViewModels\TitleBarModel.cs:line 34
+   at XNKApp.UserControls.TitleBar..ctor() in C:\Software\NIW\Project_XNK\XNKApp\UserControls\TitleBar.xaml.cs:line 49
+   --- End of inner exception stack trace ---
+   at System.RuntimeTypeHandle.CreateInstance(RuntimeType type, Boolean publicOnly, Boolean noCheck, Boolean& canBeCached, RuntimeMethodHandleInternal& ctor, Boolean& bNeedSecurityCheck)
+   at System.RuntimeType.CreateInstanceSlow(Boolean publicOnly, Boolean skipCheckThis, Boolean fillCache, StackCrawlMark& stackMark)
+   at System.RuntimeType.CreateInstanceDefaultCtor(Boolean publicOnly, Boolean skipCheckThis, Boolean fillCache, StackCrawlMark& stackMark)
+   at System.Activator.CreateInstance(Type type, Boolean nonPublic)
+   at System.RuntimeType.CreateInstanceImpl(BindingFlags bindingAttr, Binder binder, Object[] args, CultureInfo culture, Object[] activationAttributes, StackCrawlMark& stackMark)
+   at System.Activator.CreateInstance(Type type, BindingFlags bindingAttr, Binder binder, Object[] args, CultureInfo culture, Object[] activationAttributes)
+   at System.Activator.CreateInstance(Type type, Object[] args)
+   at System.Xaml.Schema.SafeReflectionInvoker.CreateInstanceCritical(Type type, Object[] arguments)
+   at System.Xaml.Schema.SafeReflectionInvoker.CreateInstance(Type type, Object[] arguments)
+   at System.Xaml.Schema.XamlTypeInvoker.CreateInstance(Object[] arguments)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CreateInstanceWithCtor(XamlType xamlType, Object[] args)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CreateInstance(XamlType xamlType, Object[] args)
+   at MS.Internal.Xaml.Runtime.PartialTrustTolerantRuntime.CreateInstance(XamlType xamlType, Object[] args)
+   at System.Xaml.XamlObjectWriter.Logic_CreateAndAssignToParentStart(ObjectWriterContext ctx)
+   at System.Xaml.XamlObjectWriter.WriteStartMember(XamlMember property)
+   at System.Xaml.XamlWriter.WriteNode(XamlReader reader)
+   at System.Windows.Markup.WpfXamlLoader.TransformNodes(XamlReader xamlReader, XamlObjectWriter xamlWriter, Boolean onlyLoadOneNode, Boolean skipJournaledProperties, Boolean shouldPassLineNumberInfo, IXamlLineInfo xamlLineInfo, IXamlLineInfoConsumer xamlLineInfoConsumer, XamlContextStack`1 stack, IStyleConnector styleConnector)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at XNKApp.MainWindow.InitializeComponent() in C:\Software\NIW\Project_XNK\XNKApp\MainWindow.xaml:line 1
+   at XNKApp.MainWindow..ctor() in C:\Software\NIW\Project_XNK\XNKApp\MainWindow.xaml.cs:line 30
+   at XNKApp.ViewModels.LoginViewModel.<>c__DisplayClass60_0.<Login>b__1(Object o, RunWorkerCompletedEventArgs ea) in C:\Software\NIW\Project_XNK\XNKApp\ViewModels\LoginViewModel.cs:line 183
+
+
+11:00:44.905:	showWarningNotification
+ Internal Server Error
+
+
+11:02:34.183:	showWarningNotification
+ Internal Server Error
+
+
+11:07:05.663:	showWarningNotification
+ Internal Server Error
+
+
+11:07:56.664:	showWarningNotification
+ Internal Server Error
+
+
+11:09:29.319:	showWarningNotification
+ Internal Server Error
+
+
+11:14:00.985:	showWarningNotification
+ Internal Server Error
+
+
+11:14:40.390:	showWarningNotification
+ System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at XNKApp.ViewModels.TitleBarModel..ctor() in C:\Software\NIW\Project_XNK\XNKApp\ViewModels\TitleBarModel.cs:line 34
+   at XNKApp.UserControls.TitleBar..ctor() in C:\Software\NIW\Project_XNK\XNKApp\UserControls\TitleBar.xaml.cs:line 49
+   --- End of inner exception stack trace ---
+   at System.RuntimeTypeHandle.CreateInstance(RuntimeType type, Boolean publicOnly, Boolean noCheck, Boolean& canBeCached, RuntimeMethodHandleInternal& ctor, Boolean& bNeedSecurityCheck)
+   at System.RuntimeType.CreateInstanceSlow(Boolean publicOnly, Boolean skipCheckThis, Boolean fillCache, StackCrawlMark& stackMark)
+   at System.RuntimeType.CreateInstanceDefaultCtor(Boolean publicOnly, Boolean skipCheckThis, Boolean fillCache, StackCrawlMark& stackMark)
+   at System.Activator.CreateInstance(Type type, Boolean nonPublic)
+   at System.RuntimeType.CreateInstanceImpl(BindingFlags bindingAttr, Binder binder, Object[] args, CultureInfo culture, Object[] activationAttributes, StackCrawlMark& stackMark)
+   at System.Activator.CreateInstance(Type type, BindingFlags bindingAttr, Binder binder, Object[] args, CultureInfo culture, Object[] activationAttributes)
+   at System.Activator.CreateInstance(Type type, Object[] args)
+   at System.Xaml.Schema.SafeReflectionInvoker.CreateInstanceCritical(Type type, Object[] arguments)
+   at System.Xaml.Schema.SafeReflectionInvoker.CreateInstance(Type type, Object[] arguments)
+   at System.Xaml.Schema.XamlTypeInvoker.CreateInstance(Object[] arguments)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CreateInstanceWithCtor(XamlType xamlType, Object[] args)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CreateInstance(XamlType xamlType, Object[] args)
+   at MS.Internal.Xaml.Runtime.PartialTrustTolerantRuntime.CreateInstance(XamlType xamlType, Object[] args)
+   at System.Xaml.XamlObjectWriter.Logic_CreateAndAssignToParentStart(ObjectWriterContext ctx)
+   at System.Xaml.XamlObjectWriter.WriteStartMember(XamlMember property)
+   at System.Xaml.XamlWriter.WriteNode(XamlReader reader)
+   at System.Windows.Markup.WpfXamlLoader.TransformNodes(XamlReader xamlReader, XamlObjectWriter xamlWriter, Boolean onlyLoadOneNode, Boolean skipJournaledProperties, Boolean shouldPassLineNumberInfo, IXamlLineInfo xamlLineInfo, IXamlLineInfoConsumer xamlLineInfoConsumer, XamlContextStack`1 stack, IStyleConnector styleConnector)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at XNKApp.MainWindow.InitializeComponent() in C:\Software\NIW\Project_XNK\XNKApp\MainWindow.xaml:line 1
+   at XNKApp.MainWindow..ctor() in C:\Software\NIW\Project_XNK\XNKApp\MainWindow.xaml.cs:line 30
+   at XNKApp.ViewModels.LoginViewModel.<>c__DisplayClass60_0.<Login>b__1(Object o, RunWorkerCompletedEventArgs ea) in C:\Software\NIW\Project_XNK\XNKApp\ViewModels\LoginViewModel.cs:line 183
+
+
+11:25:55.057:	showWarningNotification
+ System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at XNKApp.ViewModels.TitleBarModel..ctor() in C:\Software\NIW\Project_XNK\XNKApp\ViewModels\TitleBarModel.cs:line 34
+   at XNKApp.UserControls.TitleBar..ctor() in C:\Software\NIW\Project_XNK\XNKApp\UserControls\TitleBar.xaml.cs:line 49
+   --- End of inner exception stack trace ---
+   at System.RuntimeTypeHandle.CreateInstance(RuntimeType type, Boolean publicOnly, Boolean noCheck, Boolean& canBeCached, RuntimeMethodHandleInternal& ctor, Boolean& bNeedSecurityCheck)
+   at System.RuntimeType.CreateInstanceSlow(Boolean publicOnly, Boolean skipCheckThis, Boolean fillCache, StackCrawlMark& stackMark)
+   at System.RuntimeType.CreateInstanceDefaultCtor(Boolean publicOnly, Boolean skipCheckThis, Boolean fillCache, StackCrawlMark& stackMark)
+   at System.Activator.CreateInstance(Type type, Boolean nonPublic)
+   at System.RuntimeType.CreateInstanceImpl(BindingFlags bindingAttr, Binder binder, Object[] args, CultureInfo culture, Object[] activationAttributes, StackCrawlMark& stackMark)
+   at System.Activator.CreateInstance(Type type, BindingFlags bindingAttr, Binder binder, Object[] args, CultureInfo culture, Object[] activationAttributes)
+   at System.Activator.CreateInstance(Type type, Object[] args)
+   at System.Xaml.Schema.SafeReflectionInvoker.CreateInstanceCritical(Type type, Object[] arguments)
+   at System.Xaml.Schema.SafeReflectionInvoker.CreateInstance(Type type, Object[] arguments)
+   at System.Xaml.Schema.XamlTypeInvoker.CreateInstance(Object[] arguments)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CreateInstanceWithCtor(XamlType xamlType, Object[] args)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CreateInstance(XamlType xamlType, Object[] args)
+   at MS.Internal.Xaml.Runtime.PartialTrustTolerantRuntime.CreateInstance(XamlType xamlType, Object[] args)
+   at System.Xaml.XamlObjectWriter.Logic_CreateAndAssignToParentStart(ObjectWriterContext ctx)
+   at System.Xaml.XamlObjectWriter.WriteStartMember(XamlMember property)
+   at System.Xaml.XamlWriter.WriteNode(XamlReader reader)
+   at System.Windows.Markup.WpfXamlLoader.TransformNodes(XamlReader xamlReader, XamlObjectWriter xamlWriter, Boolean onlyLoadOneNode, Boolean skipJournaledProperties, Boolean shouldPassLineNumberInfo, IXamlLineInfo xamlLineInfo, IXamlLineInfoConsumer xamlLineInfoConsumer, XamlContextStack`1 stack, IStyleConnector styleConnector)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at XNKApp.MainWindow.InitializeComponent() in C:\Software\NIW\Project_XNK\XNKApp\MainWindow.xaml:line 1
+   at XNKApp.MainWindow..ctor() in C:\Software\NIW\Project_XNK\XNKApp\MainWindow.xaml.cs:line 30
+   at XNKApp.ViewModels.LoginViewModel.<>c__DisplayClass60_0.<Login>b__1(Object o, RunWorkerCompletedEventArgs ea) in C:\Software\NIW\Project_XNK\XNKApp\ViewModels\LoginViewModel.cs:line 187
+
+
+11:29:35.545:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:30:38.892:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:30:41.189:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:30:42.350:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:30:43.530:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:30:51.721:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:30:54.578:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:32:38.320:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:33:12.912:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:33:14.824:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:33:15.014:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:33:15.248:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:33:15.408:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:33:15.559:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:33:15.759:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:33:15.939:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:33:17.023:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:33:17.306:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:33:17.443:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:33:17.675:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:33:17.827:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:33:18.015:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:33:22.821:	showWarningNotification
+ Invalid email or password.
+
+
+11:33:23.783:	showWarningNotification
+ Invalid email or password.
+
+
+11:33:23.999:	showWarningNotification
+ Invalid email or password.
+
+
+11:33:24.191:	showWarningNotification
+ Invalid email or password.
+
+
+11:33:24.397:	showWarningNotification
+ Invalid email or password.
+
+
+11:33:24.597:	showWarningNotification
+ Invalid email or password.
+
+
+11:33:24.804:	showWarningNotification
+ Invalid email or password.
+
+
+11:33:24.954:	showWarningNotification
+ Invalid email or password.
+
+
+11:33:25.170:	showWarningNotification
+ Invalid email or password.
+
+
+11:33:25.360:	showWarningNotification
+ Invalid email or password.
+
+

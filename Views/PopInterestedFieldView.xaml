@@ -1,0 +1,202 @@
+﻿<Controls:MetroWindow  xmlns:Controls="http://metro.mahapps.com/winfx/xaml/controls"
+                       x:Class="XNKApp.Views.PopInterestedFieldView"
+                       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                       xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                       xmlns:local="clr-namespace:XNKApp.Views"
+                       mc:Ignorable="d"
+                       Title="PopInterestedFieldView"
+                       BorderBrush="White"
+                       Background="White"
+                       TitleBarHeight="0"
+                       WindowStartupLocation="CenterScreen"
+                       ShowInTaskbar="False"
+                       GlowBrush="White"
+                       SizeToContent="Height"
+                       WindowStyle="None"
+                       Loaded="MetroWindow_Loaded"
+                       Width="400"
+                       ResizeMode="NoResize">
+    <Grid Margin="5">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="56"></RowDefinition>
+            <RowDefinition Height="36"></RowDefinition>
+            <RowDefinition Height="400"></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0">
+            <Border ClipToBounds="True"
+                    Width="56"
+                    Height="56"
+                    VerticalAlignment="Center"
+                    HorizontalAlignment="Left"
+                    CornerRadius="8 8 0 0"
+                    Background="#FFFFFF">
+                <Canvas x:Name="Add"
+                        Background="Transparent"
+                        Height="41"
+                        HorizontalAlignment="Left"
+                        VerticalAlignment="Center">
+
+                    <Button Canvas.Left="10"
+                            Canvas.Top="7"
+                            Style="{StaticResource ImageButtonStyle}"
+                            Click="Add_Click">
+                        <Border CornerRadius="12"
+                                Background="Transparent">
+                            <StackPanel HorizontalAlignment="Center"
+                                        VerticalAlignment="Center">
+                                <Image Width="24"
+                                       Height="24"
+                                       Opacity="0.6"
+                                       Source="pack://application:,,,/Images/plus.png" />
+                            </StackPanel>
+                        </Border>
+                    </Button>
+                </Canvas>
+            </Border>
+            <TextBlock VerticalAlignment="Center"
+                       Foreground="#2114BE"
+                       FontSize="18"
+                       Text="{DynamicResource Interested}"
+                       HorizontalAlignment="Center">
+            </TextBlock>
+            <Border ClipToBounds="True"
+                    Width="56"
+                    Height="56"
+                    HorizontalAlignment="Right"
+                    CornerRadius="8 8 0 0"
+                    Background="#FFFFFF">
+                <Canvas x:Name="Header"
+                        Background="Transparent"
+                        Height="41"
+                        HorizontalAlignment="Right"
+                        VerticalAlignment="Center">
+
+                    <Button Canvas.Right="10"
+                            Canvas.Top="7"
+                            Style="{StaticResource ImageButtonStyle}"
+                            Click="CloseImageButton_Click">
+                        <Border Width="24"
+                                Height="24"
+                                CornerRadius="12"
+                                Background="#76828B">
+                            <StackPanel HorizontalAlignment="Center"
+                                        VerticalAlignment="Center">
+                                <Image Width="16"
+                                       Height="16"
+                                       Source="pack://application:,,,/Images/close24px.png" />
+                            </StackPanel>
+                        </Border>
+                    </Button>
+                </Canvas>
+            </Border>
+
+        </Grid>
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="36"></ColumnDefinition>
+                <ColumnDefinition Width="2*"></ColumnDefinition>
+                <ColumnDefinition Width="1"></ColumnDefinition>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <CheckBox Width="36"
+                      Grid.Column="0"
+                      Height="36"
+                      Padding="0"
+                      Margin="10 0 0 0"
+                      IsChecked="False"
+                      x:Name="SelectAllIntersted"
+                      Click="SelectAllIntersted_Click"
+                      HorizontalAlignment="Left"
+                      VerticalAlignment="Center"
+                      Background="Black"
+                      BorderBrush="#76828B"></CheckBox>
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center"
+                        Grid.Column="1">
+                <TextBlock Foreground="Black"
+                           Text="{DynamicResource Interested}"
+                           FontWeight="Bold"
+                           Margin="0 0 5 0">
+                </TextBlock>
+                <TextBlock x:Name="tbl_count_interested"
+                           Foreground="Black"
+                           FontWeight="Bold">
+                </TextBlock>
+            </StackPanel>
+
+            <StackPanel Grid.Column="2"
+                        Background="White"></StackPanel>
+            <Image Width="16"
+                   Grid.Column="3"
+                   HorizontalAlignment="Center"
+                   PreviewMouseDown="Image_Delete_All_Click"
+                   VerticalAlignment="Center"
+                   Margin="0 0 60 0"
+                   Height="16"
+                   Source="/Images/bin.png">
+            </Image>
+        </Grid>
+        <ScrollViewer Grid.Row="2"
+                      VerticalScrollBarVisibility="Auto">
+            <ItemsControl x:Name="ic_interested_fiel">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Border Background="#0E4689"
+                                Width="auto"
+                                Height="40"
+                                BorderThickness="1"
+                                Margin="0 0 10 10"
+                                Padding="10"
+                                CornerRadius="10">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="36"></ColumnDefinition>
+                                    <ColumnDefinition Width="2*"></ColumnDefinition>
+                                    <ColumnDefinition Width="1"></ColumnDefinition>
+                                    <ColumnDefinition Width="*"></ColumnDefinition>
+                                </Grid.ColumnDefinitions>
+                                <CheckBox Grid.Column="0"
+                                          Width="26"
+                                          Height="26"
+                                          Margin="0"
+                                          Padding="0"
+                                          Click="Item_Interested_Click"
+                                          HorizontalAlignment="Right"
+                                          VerticalAlignment="Center"
+                                          Background="White"
+                                          IsChecked="{Binding IsCheckSelect}"
+                                          BorderBrush="#76828B"></CheckBox>
+                                <TextBlock Foreground="White"
+                                           Text="{Binding Name}"
+                                           Grid.Column="1"
+                                           FontWeight="Bold"
+                                           Margin="0 0 5 0"
+                                           HorizontalAlignment="Center"
+                                           VerticalAlignment="Center">
+
+                                </TextBlock>
+                                <StackPanel Grid.Column="2"
+                                            Background="White"></StackPanel>
+                                <Image Width="16"
+                                       Height="16"
+                                       PreviewMouseDown="Image_Interested_Click"
+                                       Grid.Column="3"
+                                       Source="/Images/remove.png">
+                                </Image>
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <StackPanel />
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+            </ItemsControl>
+        </ScrollViewer>
+    </Grid>
+</Controls:MetroWindow>

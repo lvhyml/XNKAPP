@@ -1,0 +1,600 @@
+﻿<UserControl x:Class="XNKApp.UserControls.CompanyRegisterControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:XNKApp.UserControls"
+             mc:Ignorable="d"
+             xmlns:loading="clr-namespace:LoadingIndicators.WPF;assembly=LoadingIndicators.WPF"
+             Background="White"
+             Name="companyRegisterWindow"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             MinHeight="686"
+             xmlns:Convert="clr-namespace:XNKApp.Utils"
+             xmlns:i="http://schemas.microsoft.com/xaml/behaviors"
+             MinWidth="841">
+    <UserControl.Resources>
+        <Convert:Converter x:Key="Converters"></Convert:Converter>
+    </UserControl.Resources>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+
+        <Grid Grid.Row="0"
+              Margin="50 0 50 0"
+              Grid.Column="0">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="36" />
+                    <RowDefinition Height="42" />
+                </Grid.RowDefinitions>
+                <TextBlock Grid.Row="0"
+                           Margin="10 0 0 0"
+                           FontFamily="Red Hat Display"
+                           Foreground="#000000"
+                           FontSize="24"
+                           Text="{DynamicResource Organization_Name}">
+
+                </TextBlock>
+                <Border Margin="10 0 0 0"
+                        Grid.Row="1"
+                        BorderBrush="Black"
+                        BorderThickness="1 1 1 1"
+                        x:Name="bd_Username"
+                        HorizontalAlignment="Stretch"
+                        Background="#FEFAFA"
+                        CornerRadius="8">
+                    <TextBox HorizontalAlignment="Stretch"
+                             VerticalAlignment="Stretch"
+                             Background="Transparent"
+                             BorderBrush="Transparent"
+                             materialDesign:TextFieldAssist.DecorationVisibility="Hidden"
+                             BorderThickness="0"
+                             x:Name="Username"
+                             VerticalContentAlignment="Center"
+                             FontFamily="Roboto"
+                             FontSize="24"
+                             Foreground="#000000"
+                             TextChanged="Username_TextChanged"
+                             CaretBrush="#000000"
+                             Padding="4"
+                             HorizontalContentAlignment="Left" />
+                </Border>
+            </Grid>
+        </Grid>
+        <Grid Grid.Row="1"
+              Margin="50 14 50 0"
+              Grid.Column="0">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="36" />
+                    <RowDefinition Height="42" />
+                </Grid.RowDefinitions>
+                <TextBlock Grid.Row="0"
+                           Margin="10 0 0 0"
+                           FontFamily="Red Hat Display"
+                           Foreground="#000000"
+                           FontSize="24"
+                           Text="{DynamicResource Mail}">
+
+                </TextBlock>
+                <Border Margin="10 0 0 0"
+                        Grid.Row="1"
+                        BorderBrush="Black"
+                        BorderThickness="1 1 1 1"
+                        x:Name="bd_Email"
+                        HorizontalAlignment="Stretch"
+                        Background="#FEFAFA"
+                        CornerRadius="8">
+                    <TextBox HorizontalAlignment="Stretch"
+                             VerticalAlignment="Stretch"
+                             Background="Transparent"
+                             BorderBrush="Transparent"
+                             BorderThickness="0"
+                             x:Name="Email"
+                             VerticalContentAlignment="Center"
+                             FontFamily="Roboto"
+                             materialDesign:TextFieldAssist.DecorationVisibility="Hidden"
+                             FontSize="24"
+                             Foreground="#000000"
+                             TextChanged="Email_TextChanged"
+                             CaretBrush="#000000"
+                             Padding="4"
+                             HorizontalContentAlignment="Left" />
+                </Border>
+            </Grid>
+        </Grid>
+        <Grid Grid.Row="2"
+              Margin="50 14 50 0"
+              Grid.Column="0">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="36" />
+                    <RowDefinition Height="42" />
+                </Grid.RowDefinitions>
+                <TextBlock Grid.Row="0"
+                           Margin="10 0 0 0"
+                           FontFamily="Red Hat Display"
+                           Foreground="#000000"
+                           FontSize="24"
+                           Text="{DynamicResource Pass}">
+
+                </TextBlock>
+                <Border Margin="10 0 0 0"
+                        Grid.Row="1"
+                        BorderBrush="Black"
+                        BorderThickness="1 1 1 1"
+                        x:Name="bd_Pass"
+                        HorizontalAlignment="Stretch"
+                        Background="#FEFAFA"
+                        CornerRadius="8">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <TextBox Grid.Column="1"
+                                 Background="Transparent"
+                                 BorderBrush="Transparent"
+                                 BorderThickness="0"
+                                 Padding="4"
+                                 VerticalAlignment="Center"
+                                 materialDesign:TextFieldAssist.DecorationVisibility="Hidden"
+                                 VerticalContentAlignment="Center"
+                                 FontFamily="Roboto"
+                                 FontSize="15"
+                                 Foreground="#000000"
+                                 CaretBrush="#000000"
+                                 x:Name="TxtPassHidden"
+                                 Text="{Binding TxtPassHidden, Mode=TwoWay}"
+                                 ToolTip="{DynamicResource Password}"
+                                 HorizontalContentAlignment="Left"
+                                 Visibility="Collapsed">
+                            <i:Interaction.Triggers>
+                                <i:EventTrigger EventName="TextChanged">
+                                    <i:InvokeCommandAction Command="{Binding PasswordTextChanged}"
+                                                           CommandParameter="{Binding ElementName=TxtPassHidden}" />
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                        </TextBox>
+                        <PasswordBox Grid.Column="1"
+                                     Background="Transparent"
+                                     BorderBrush="Transparent"
+                                     BorderThickness="0"
+                                     materialDesign:TextFieldAssist.DecorationVisibility="Hidden"
+                                     Padding="4"
+                                     VerticalAlignment="Center"
+                                     VerticalContentAlignment="Center"
+                                     CaretBrush="#000000"
+                                     FontFamily="Roboto"
+                                     FontSize="15"
+                                     Foreground="#000000"
+                                     Name="Password"
+                                     HorizontalContentAlignment="Left">
+                            <i:Interaction.Triggers>
+                                <i:EventTrigger EventName="PasswordChanged">
+                                    <i:InvokeCommandAction Command="{Binding PasswordChanged}"
+                                                           CommandParameter="{Binding ElementName=Password}" />
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                        </PasswordBox>
+                        <Image Grid.Column="2"
+                               x:Name="imgShowPass"
+                               HorizontalAlignment="Right"
+                               Width="16"
+                               Margin="0 0 8 0"
+                               Source="/Images/eye-outline.png"
+                               MouseLeftButtonDown="ShowPassword">
+                        </Image>
+                        <Image Grid.Column="2"
+                               x:Name="imgHidePass"
+                               HorizontalAlignment="Right"
+                               Width="16"
+                               Margin="0 0 8 0"
+                               Source="/Images/eye-off-outline.png"
+                               Visibility="Hidden"
+                               MouseLeftButtonDown="HidePassword">
+                        </Image>
+                    </Grid>
+                </Border>
+            </Grid>
+        </Grid>
+        <Grid Grid.Row="3"
+              Margin="50 14 50 0"
+              Grid.Column="0">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="36" />
+                    <RowDefinition Height="42" />
+                </Grid.RowDefinitions>
+                <TextBlock Grid.Row="0"
+                           Margin="10 0 0 0"
+                           FontFamily="Red Hat Display"
+                           Foreground="#000000"
+                           FontSize="24"
+                           Text="{DynamicResource ConfirmPass}">
+
+                </TextBlock>
+                <Border Margin="10 0 0 0"
+                        Grid.Row="1"
+                        BorderBrush="Black"
+                        BorderThickness="1 1 1 1"
+                        x:Name="bd_ConfirmPass"
+                        HorizontalAlignment="Stretch"
+                        Background="#FEFAFA"
+                        CornerRadius="8">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <TextBox Grid.Column="1"
+                                 Background="Transparent"
+                                 BorderBrush="Transparent"
+                                 BorderThickness="0"
+                                 Padding="4"
+                                 VerticalAlignment="Center"
+                                 materialDesign:TextFieldAssist.DecorationVisibility="Hidden"
+                                 VerticalContentAlignment="Center"
+                                 FontFamily="Roboto"
+                                 FontSize="15"
+                                 Foreground="#000000"
+                                 CaretBrush="#000000"
+                                 x:Name="TxtConfirmPasswordHidden"
+                                 Text="{Binding TxtPassHidden, Mode=TwoWay}"
+                                 ToolTip="{DynamicResource Password}"
+                                 HorizontalContentAlignment="Left"
+                                 Visibility="Collapsed">
+                            <i:Interaction.Triggers>
+                                <i:EventTrigger EventName="TextChanged">
+                                    <i:InvokeCommandAction Command="{Binding PasswordTextChanged}"
+                                                           CommandParameter="{Binding ElementName=TxtConfirmPasswordHidden}" />
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                        </TextBox>
+                        <PasswordBox Grid.Column="1"
+                                     Background="Transparent"
+                                     BorderBrush="Transparent"
+                                     BorderThickness="0"
+                                     materialDesign:TextFieldAssist.DecorationVisibility="Hidden"
+                                     Padding="4"
+                                     VerticalAlignment="Center"
+                                     VerticalContentAlignment="Center"
+                                     CaretBrush="#000000"
+                                     FontFamily="Roboto"
+                                     FontSize="15"
+                                     Foreground="#000000"
+                                     Name="ConfirmPassword"
+                                     HorizontalContentAlignment="Left">
+                            <i:Interaction.Triggers>
+                                <i:EventTrigger EventName="PasswordChanged">
+                                    <i:InvokeCommandAction Command="{Binding PasswordChanged}"
+                                                           CommandParameter="{Binding ElementName=ConfirmPassword}" />
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                        </PasswordBox>
+                        <Image Grid.Column="2"
+                               x:Name="imgShowConfirmPassword"
+                               HorizontalAlignment="Right"
+                               Width="16"
+                               Margin="0 0 8 0"
+                               Source="/Images/eye-outline.png"
+                               MouseLeftButtonDown="ShowConfirmPassword">
+                        </Image>
+                        <Image Grid.Column="2"
+                               x:Name="imgHideConfirmPassword"
+                               HorizontalAlignment="Right"
+                               Width="16"
+                               Margin="0 0 8 0"
+                               Source="/Images/eye-off-outline.png"
+                               Visibility="Hidden"
+                               MouseLeftButtonDown="HideConfirmPassword">
+                        </Image>
+                    </Grid>
+                </Border>
+            </Grid>
+        </Grid>
+        <Grid Grid.Row="4"
+              Margin="50 14 50 0"
+              Grid.Column="0">
+            <StackPanel Orientation="Vertical"
+                        Margin="10 0 0 0">
+                <TextBlock Text="{DynamicResource AccountType}"
+                           FontSize="24">
+
+                </TextBlock>
+                <RadioButton Margin="10,5,0,0"
+                             GroupName="AccountType"
+                             FontSize="24"
+                             Click="rdb_importer_Click"
+                             x:Name="rdb_importer"
+                             Content="{DynamicResource Importer}"
+                             Background="Black"
+                             Foreground="Black"></RadioButton>
+                <RadioButton Margin="10,5,0,0"
+                             GroupName="AccountType"
+                             x:Name="rdb_exporter"
+                             Click="rdb_importer_Click"
+                             FontSize="24"
+                             Content="{DynamicResource Exporter}"
+                             Background="Black"
+                             Foreground="Black"></RadioButton>
+            </StackPanel>
+        </Grid>
+
+        <Grid Grid.Row="0"
+              Margin="25 0 50 0"
+              Grid.Column="1">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="36" />
+                    <RowDefinition Height="42" />
+                </Grid.RowDefinitions>
+                <TextBlock Grid.Row="0"
+                           Margin="10 0 0 0"
+                           FontFamily="Red Hat Display"
+                           Foreground="#000000"
+                           FontSize="24"
+                           Text="{DynamicResource Tax}">
+
+                </TextBlock>
+                <Border Margin="10 0 0 0"
+                        Grid.Row="1"
+                        BorderBrush="Black"
+                        BorderThickness="1 1 1 1"
+                        x:Name="bd_Tax"
+                        HorizontalAlignment="Stretch"
+                        Background="#FEFAFA"
+                        CornerRadius="8">
+                    <TextBox HorizontalAlignment="Stretch"
+                             VerticalAlignment="Stretch"
+                             Background="Transparent"
+                             BorderBrush="Transparent"
+                             BorderThickness="0"
+                             x:Name="Tax"
+                             VerticalContentAlignment="Center"
+                             FontFamily="Roboto"
+                             FontSize="24"
+                             materialDesign:TextFieldAssist.DecorationVisibility="Hidden"
+                             Foreground="#000000"
+                             TextChanged="Tax_TextChanged"
+                             CaretBrush="#000000"
+                             Padding="4"
+                             HorizontalContentAlignment="Left" />
+                </Border>
+            </Grid>
+        </Grid>
+        <Grid Grid.Row="1"
+              Margin="25 14 50 0"
+              Grid.Column="1">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="36" />
+                    <RowDefinition Height="42" />
+                </Grid.RowDefinitions>
+                <TextBlock Grid.Row="0"
+                           Margin="10 0 0 0"
+                           FontFamily="Red Hat Display"
+                           Foreground="#000000"
+                           FontSize="24"
+                           Text="{DynamicResource Phone}">
+
+                </TextBlock>
+                <Border Margin="10 0 0 0"
+                        Grid.Row="1"
+                        BorderBrush="Black"
+                        BorderThickness="1 1 1 1"
+                        x:Name="bd_Phone"
+                        HorizontalAlignment="Stretch"
+                        Background="#FEFAFA"
+                        CornerRadius="8">
+                    <TextBox HorizontalAlignment="Stretch"
+                             VerticalAlignment="Stretch"
+                             Background="Transparent"
+                             BorderBrush="Transparent"
+                             BorderThickness="0"
+                             x:Name="Phone"
+                             VerticalContentAlignment="Center"
+                             FontFamily="Roboto"
+                             FontSize="24"
+                             materialDesign:TextFieldAssist.DecorationVisibility="Hidden"
+                             Foreground="#000000"
+                             TextChanged="Phone_TextChanged"
+                             CaretBrush="#000000"
+                             Padding="4"
+                             HorizontalContentAlignment="Left" />
+                </Border>
+            </Grid>
+        </Grid>
+        <Grid Grid.Row="2"
+              Margin="25 14 50 0"
+              Grid.Column="1">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="36" />
+                    <RowDefinition Height="42" />
+                </Grid.RowDefinitions>
+                <TextBlock Grid.Row="0"
+                           Margin="10 0 0 0"
+                           FontFamily="Red Hat Display"
+                           Foreground="#000000"
+                           FontSize="24"
+                           Text="{DynamicResource Country}">
+
+                </TextBlock>
+                <Border Margin="10 0 0 0"
+                        Grid.Row="1"
+                        BorderBrush="Black"
+                        BorderThickness="1 1 1 1"
+                        x:Name="bd_Country"
+                        HorizontalAlignment="Stretch"
+                        Background="#FEFAFA"
+                        CornerRadius="8">
+                    <ComboBox Name="CountryrCombo"
+                              ItemsSource="{Binding ElementName=companyRegisterWindow, Path=Countries}"
+                              SelectedValuePath="code"
+                              materialDesign:TextFieldAssist.DecorationVisibility="Hidden"
+                              BorderThickness="0"
+                              Margin="0 0 10 0"
+                              SelectedValue="{Binding ElementName=companyRegisterWindow, Path=SelectedCountry}">
+                        <ComboBox.ItemTemplate>
+                            <DataTemplate>
+                                <StackPanel Orientation="Horizontal">
+                                    <Image Width="20"
+                                           Height="20"
+                                           Margin="10 0 0 0"
+                                           Source="{Binding code, Converter={StaticResource Converters}}" />
+                                    <TextBlock Margin="10 0 0 0"
+                                               HorizontalAlignment="Stretch"
+                                               VerticalAlignment="Center"
+                                               FontSize="24"
+                                               Text="{Binding country_Text}" />
+                                </StackPanel>
+                            </DataTemplate>
+                        </ComboBox.ItemTemplate>
+                        <i:Interaction.Triggers>
+                            <i:EventTrigger EventName="SelectionChanged">
+                                <i:InvokeCommandAction Command="{Binding DropBox_Country}"
+                                                       CommandParameter="{Binding ElementName=CountryrCombo}" />
+                            </i:EventTrigger>
+                        </i:Interaction.Triggers>
+                    </ComboBox>
+                </Border>
+            </Grid>
+        </Grid>
+
+        <Grid Grid.Row="3"
+              Margin="25 14 50 0"
+              Grid.RowSpan="2"
+              Grid.Column="1">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="36" />
+                    <RowDefinition MinHeight="120" />
+                </Grid.RowDefinitions>
+                <TextBlock Grid.Row="0"
+                           Margin="10 0 0 0"
+                           FontFamily="Red Hat Display"
+                           Foreground="#000000"
+                           FontSize="24"
+                           Text="{DynamicResource Interested}">
+
+                </TextBlock>
+                <Border Margin="10 0 0 0"
+                        BorderBrush="Black"
+                        Grid.Row="1"
+                        BorderThickness="1 1 1 1"
+                        HorizontalAlignment="Stretch"
+                        Background="#FEFAFA"
+                        CornerRadius="8">
+                    <TextBox HorizontalAlignment="Stretch"
+                             VerticalAlignment="Stretch"
+                             Background="Transparent"
+                             BorderBrush="Transparent"
+                             materialDesign:TextFieldAssist.DecorationVisibility="Hidden"
+                             BorderThickness="0"
+                             x:Name="Interested"
+                             FontFamily="Roboto"
+                             FontSize="24"
+                             Foreground="#000000"
+                             TextChanged="Interested_TextChanged"
+                             CaretBrush="#000000"
+                             Padding="4"
+                             HorizontalContentAlignment="Left" />
+                </Border>
+            </Grid>
+        </Grid>
+       
+        <Grid Grid.Row="5"
+              Margin="50 0 50 0"
+              Grid.Column="0">
+            <Grid>
+                <Border Margin="10 0 0 0"
+                        Grid.Row="1"
+                        Height="54"
+                        BorderBrush="Black"
+                        BorderThickness="1 1 1 1"
+                        x:Name="bd_Register"
+                        Background="#1F88C9"
+                        CornerRadius="8">
+                    <Button HorizontalAlignment="Stretch"
+                            VerticalAlignment="Stretch"
+                            BorderBrush="Transparent"
+                            Background="Transparent"
+                            Cursor="Hand"
+                            Height="54"
+                            Width="{Binding bd_Register}"
+                            FontWeight="Bold"
+                            BorderThickness="0"
+                            Content="{DynamicResource Register}"
+                            x:Name="Register"
+                            FontFamily="Roboto"
+                            FontSize="24"
+                            Foreground="#ffffff"
+                            Click="Register_Click"
+                            Padding="4"
+                            HorizontalContentAlignment="Center" />
+                </Border>
+            </Grid>
+        </Grid>
+
+        <Grid Grid.Row="5"
+              Margin="25 0 50 0"
+              Grid.Column="1">
+            <Grid>
+                <Border Margin="10 0 0 0"
+                        Grid.Row="1"
+                        Height="54"
+                        BorderBrush="Black"
+                        BorderThickness="1 1 1 1"
+                        x:Name="bd_Cancel"
+                        Background="#1F88C9"
+                        CornerRadius="8">
+                    <Button HorizontalAlignment="Stretch"
+                            VerticalAlignment="Stretch"
+                            BorderBrush="Transparent"
+                            Background="Transparent"
+                            Cursor="Hand"
+                            Height="54"
+                            FontWeight="Bold"
+                            BorderThickness="0"
+                            Content="{DynamicResource Cancel}"
+                            x:Name="Cancel"
+                            FontFamily="Roboto"
+                            FontSize="24"
+                            Foreground="#ffffff"
+                            Click="Cancel_Click"
+                            Padding="4"
+                            HorizontalContentAlignment="Center" />
+                </Border>
+            </Grid>
+        </Grid>
+        <loading:LoadingIndicator Margin="0,0,0,0"
+                                  x:Name="BusyIndicator"
+                                  SpeedRatio="1"
+                                  Height="56"
+                                  Width="56"
+                                  VerticalAlignment="Stretch"
+                                  HorizontalAlignment="Stretch"
+                                  IsActive="False"
+                                  FocusVisualStyle="{x:Null}"
+                                  Style="{DynamicResource LoadingIndicatorRingStyle}"
+                                  Grid.ColumnSpan="2"
+                                  Grid.Row="3" />
+    </Grid>
+
+</UserControl>

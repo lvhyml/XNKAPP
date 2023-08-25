@@ -1,0 +1,28 @@
+12:07:51.315:	BUG -> : 
+ Exception of type 'System.Exception' was thrown. 
+    at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.SearchTab.Find_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\SearchTab.xaml.cs:line 1124
+
+
+12:08:07.337:	BUG -> : 
+ Exception of type 'System.Exception' was thrown. 
+    at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.SearchTab.Find_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\SearchTab.xaml.cs:line 1124
+
+
+12:08:29.377:	BUG -> : 
+ Exception of type 'System.Exception' was thrown. 
+    at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.SearchTab.Find_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\SearchTab.xaml.cs:line 1124
+
+
+12:08:54.654:	BUG -> : 
+ Exception of type 'System.Exception' was thrown. 
+    at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.SearchTab.Find_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\SearchTab.xaml.cs:line 1124
+
+
+15:06:00.801:	showWarningNotification
+ Địa chỉ máy không hợp lệ.
+
+

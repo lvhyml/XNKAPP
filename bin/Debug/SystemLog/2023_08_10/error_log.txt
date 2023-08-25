@@ -1,0 +1,58 @@
+09:38:46.751:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+10:12:47.472:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+10:12:47.528:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+10:12:47.529:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+10:13:30.887:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+10:13:43.787:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+10:13:45.859:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+10:15:10.243:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+10:15:12.688:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+10:15:14.721:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+10:15:17.625:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+10:36:09.854:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+10:36:27.031:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:49:25.773:	showErrorNotification
+ Chưa nhập thông tin!
+
+

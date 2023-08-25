@@ -1,0 +1,40 @@
+16:14:56.160:	showWarningNotification
+ System.Windows.Markup.XamlParseException: 'The invocation of the constructor on type 'XNKApp.UserControls.PersonProfileControl' that matches the specified binding constraints threw an exception.' Line number '65' and line position '18'. ---> System.TypeInitializationException: The type initializer for 'XNKApp.UserControls.PersonProfileControl' threw an exception. ---> System.ArgumentException: 'Countries' property was already registered by 'PersonRegisterControl'.
+   at System.Windows.DependencyProperty.RegisterCommon(String name, Type propertyType, Type ownerType, PropertyMetadata defaultMetadata, ValidateValueCallback validateValueCallback)
+   at System.Windows.DependencyProperty.Register(String name, Type propertyType, Type ownerType, PropertyMetadata typeMetadata, ValidateValueCallback validateValueCallback)
+   at System.Windows.DependencyProperty.Register(String name, Type propertyType, Type ownerType, PropertyMetadata typeMetadata)
+   at XNKApp.UserControls.PersonProfileControl..cctor() in C:\Software\NIW\Project_XNK\XNKApp\UserControls\PersonProfileControl.xaml.cs:line 193
+   --- End of inner exception stack trace ---
+   at XNKApp.UserControls.PersonProfileControl..ctor()
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at XNKApp.MainWindow.InitializeComponent() in C:\Software\NIW\Project_XNK\XNKApp\MainWindow.xaml:line 1
+   at XNKApp.MainWindow..ctor() in C:\Software\NIW\Project_XNK\XNKApp\MainWindow.xaml.cs:line 30
+   at XNKApp.ViewModels.LoginViewModel.<>c__DisplayClass60_0.<Login>b__1(Object o, RunWorkerCompletedEventArgs ea) in C:\Software\NIW\Project_XNK\XNKApp\ViewModels\LoginViewModel.cs:line 183
+
+
+16:26:38.458:	showWarningNotification
+ Tên đăng nhập không được để trống!
+
+
+16:28:11.129:	showWarningNotification
+ System.Windows.Markup.XamlParseException: 'The invocation of the constructor on type 'XNKApp.UserControls.PersonProfileControl' that matches the specified binding constraints threw an exception.' Line number '65' and line position '18'. ---> System.TypeInitializationException: The type initializer for 'XNKApp.UserControls.PersonProfileControl' threw an exception. ---> System.ArgumentException: 'Countries' property was already registered by 'PersonRegisterControl'.
+   at System.Windows.DependencyProperty.RegisterCommon(String name, Type propertyType, Type ownerType, PropertyMetadata defaultMetadata, ValidateValueCallback validateValueCallback)
+   at System.Windows.DependencyProperty.Register(String name, Type propertyType, Type ownerType, PropertyMetadata typeMetadata, ValidateValueCallback validateValueCallback)
+   at System.Windows.DependencyProperty.Register(String name, Type propertyType, Type ownerType, PropertyMetadata typeMetadata)
+   at XNKApp.UserControls.PersonProfileControl..cctor()
+   --- End of inner exception stack trace ---
+   at XNKApp.UserControls.PersonProfileControl..ctor()
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at XNKApp.MainWindow.InitializeComponent()
+   at XNKApp.MainWindow..ctor()
+   at XNKApp.ViewModels.LoginViewModel.<>c__DisplayClass60_0.<Login>b__1(Object o, RunWorkerCompletedEventArgs ea)
+
+

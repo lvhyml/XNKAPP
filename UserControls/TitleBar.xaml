@@ -1,54 +1,61 @@
 ﻿<UserControl x:Class="XNKApp.UserControls.TitleBar"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
-             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
              xmlns:local="clr-namespace:XNKApp.UserControls"
-             mc:Ignorable="d" 
-             d:DesignHeight="56" MinWidth="1280">
+             xmlns:i="http://schemas.microsoft.com/xaml/behaviors"
+             mc:Ignorable="d"
+             d:DesignHeight="56"
+             MinWidth="1280">
     <Canvas Name="cvHeader"
             Grid.Row="0"
             Width="{Binding ActualWidth, ElementName=MainScreen}"
             Background="#FFFFFF"
             MouseLeftButtonDown="cvHeader_MouseLeftButtonDown">
-        <StackPanel Orientation="Horizontal">
+        <StackPanel Orientation="Horizontal" >
             <Image Canvas.Top="13"
                    Canvas.Bottom="10"
                    Width="123"
                    Height="55"
-                   Source="pack://application:,,,/Images/logo.png" />
-            <TextBlock Margin="5 0 0 0"
-                       FontSize="16"
+                   Source="pack://application:,,,/Images/image_logo.png" />
+            <TextBlock Margin="5 0 0 7"
+                       x:Name="tbl_type_user"
+                       FontSize="20"
                        FontFamily="Inter"
                        Width="120"
                        Height="25"
+                       VerticalAlignment="Bottom"
+                       Foreground="#7350FF"
                        FontWeight="Bold"
-                       Text="For Exporter" />
+                        />
         </StackPanel>
+        
         <StackPanel Canvas.Left="326"
                     Orientation="Horizontal">
             <Image Canvas.Top="28"
                    Canvas.Left="311"
                    Width="19.3"
+                   Margin="0 0 10 0"
                    Height="21.07"
                    Source="pack://application:,,,/Images/Line 1.png" />
             <StackPanel Width="1"
                         Height="56"
                         Background="#FFFFFF" />
             <Button Name="main_Search"
-                    Width="128"
+                    Width="200"
                     Height="56"
                     Background="#FFFFFF"
                     Click="main_Search_Click"
                     Style="{StaticResource ButtonStyle_HeaderMenu}"
-                    ToolTip="Search">
+                    ToolTip="{DynamicResource Search}">
                 <Button.Content>
                     <StackPanel HorizontalAlignment="Center"
                                 VerticalAlignment="Center">
                         <TextBlock FontFamily="Inter"
                                    FontStyle="Normal"
                                    Name="tabSearch"
-                                   Text="Tra Cứu"
+                                   Text="{DynamicResource Search}"
                                    FontSize="22"
                                    VerticalAlignment="Top"></TextBlock>
                     </StackPanel>
@@ -58,19 +65,20 @@
                         Height="56"
                         Background="#FFFFFF" />
             <Button Name="main_Price"
-                    Width="128"
+                    Width="200"
                     Height="56"
+                    Visibility="Collapsed"
                     Background="#FFFFFF"
                     Click="main_Price_Click"
                     Style="{StaticResource ButtonStyle_HeaderMenu}"
-                    ToolTip="Search">
+                    ToolTip="{DynamicResource CostCal}">
                 <Button.Content>
                     <StackPanel HorizontalAlignment="Center"
                                 VerticalAlignment="Center">
                         <TextBlock FontFamily="Inter"
                                    FontStyle="Normal"
                                    Name="tabPrice"
-                                   Text="Tính Chi Phí"
+                                   Text="{DynamicResource CostCal}"
                                    FontSize="22"
                                    VerticalAlignment="Top"></TextBlock>
                     </StackPanel>
@@ -79,20 +87,63 @@
             <StackPanel Width="1"
                         Height="56"
                         Background="#FFFFFF" />
-            <Button Name="main_bService"
-                    Width="128"
+            <Button Name="main_Service"
+                    Width="200"
+                    Visibility="Collapsed"
                     Height="56"
                     Background="#FFFFFF"
-                    Click="main_bService_Click"
+                    Click="main_Service_Click"
                     Style="{StaticResource ButtonStyle_HeaderMenu}"
-                    ToolTip="Search">
+                    ToolTip="{DynamicResource Service}">
                 <Button.Content>
                     <StackPanel HorizontalAlignment="Center"
                                 VerticalAlignment="Center">
                         <TextBlock FontFamily="Inter"
                                    FontStyle="Normal"
                                    Name="tabService"
-                                   Text="Dịch vụ"
+                                   Text="{DynamicResource Service}"
+                                   FontSize="22"
+                                   VerticalAlignment="Top"></TextBlock>
+                    </StackPanel>
+                </Button.Content>
+            </Button>
+            <StackPanel Width="1"
+                        Height="56"
+                        Background="#FFFFFF" />
+            <Button Name="main_ProductMe"
+                    Width="200"
+                    Height="56"
+                    Background="#FFFFFF"
+                    Click="main_ProductMe_Click"
+                    Style="{StaticResource ButtonStyle_HeaderMenu}"
+                    ToolTip="{DynamicResource ProductMe}">
+                <Button.Content>
+                    <StackPanel HorizontalAlignment="Center"
+                                VerticalAlignment="Center">
+                        <TextBlock FontFamily="Inter"
+                                   FontStyle="Normal"
+                                   Name="tabProduct"
+                                   Text="{DynamicResource ProductMe}"
+                                   FontSize="22"
+                                   VerticalAlignment="Top"></TextBlock>
+                    </StackPanel>
+                </Button.Content>
+            </Button>
+            <Button Name="main_Administration"
+                    Width="200"
+                    Height="56"
+                    Visibility="Collapsed"
+                    Background="#FFFFFF"
+                    Click="main_Administration_Click"
+                    Style="{StaticResource ButtonStyle_HeaderMenu}"
+                    ToolTip="{DynamicResource ProductMe}">
+                <Button.Content>
+                    <StackPanel HorizontalAlignment="Center"
+                                VerticalAlignment="Center">
+                        <TextBlock FontFamily="Inter"
+                                   FontStyle="Normal"
+                                   Name="tabAdministration"
+                                   Text="{DynamicResource Admin}"
                                    FontSize="22"
                                    VerticalAlignment="Top"></TextBlock>
                     </StackPanel>
@@ -100,23 +151,119 @@
             </Button>
 
         </StackPanel>
+        
+        <StackPanel Canvas.Top="12"
+                    Canvas.Right="504"
+                    Width="57"
+                    Height="32">
+            <ComboBox x:Name="language"
+                      ItemContainerStyle="{DynamicResource ComboBoxItem_Lang}"
+                      ItemTemplate="{StaticResource LanguageItemTemplate}"
+                      ItemsSource="{Binding Source={StaticResource LanguagesDatas}}"
+                      SelectedValue="{Binding Language, Mode=TwoWay}"
+                      SelectedValuePath="@Name"
+                      Style="{StaticResource ComboBox_Lang}">
+                <i:Interaction.Triggers>
+                    <i:EventTrigger EventName="SelectionChanged">
+                        <i:InvokeCommandAction Command="{Binding DropBox_Language_Changed}"
+                                               CommandParameter="{Binding ElementName=language}" />
+                    </i:EventTrigger>
+                </i:Interaction.Triggers>
+            </ComboBox>
+        </StackPanel>
 
+        <StackPanel Canvas.Right="240"
+                    Width="250"
+                    Height="56">
+            <Button Name="main_btnAccount"
+                    Height="44"
+                    Margin="0,6,0,6"
+                    Background="Transparent"
+                    BorderBrush="Transparent"
+                    Click="ShowContextmenu"
+                    ContextMenuService.IsEnabled="False"
+                    ContextMenuService.Placement="Bottom"
+                    ContextMenuService.PlacementTarget="{Binding ElementName=main_btnAccount}"
+                    ContextMenuService.ShowOnDisabled="True"
+                    Foreground="Transparent"
+                    Style="{StaticResource ButtonStyle_Square}">
+                <Button.ContextMenu>
+                    <ContextMenu Focusable="False"
+                                 Style="{StaticResource ContextMenuStyle_LeftMenu}">
+                        <MenuItem Focusable="False"
+                                  x:Name="Profile"
+                                  Header="{DynamicResource Profile}"
+                                  Style="{StaticResource MenuItemStyle_LeftMenu}">
+                            <i:Interaction.Triggers>
+                                <i:EventTrigger EventName="Click">
+                                    <i:InvokeCommandAction Command="{Binding Btn_Profile}" />
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                        </MenuItem>
+                        <MenuItem Focusable="False"
+                                  x:Name="ChangePassword"
+                                  Header="{DynamicResource ChangePassword}"
+                                  Style="{StaticResource MenuItemStyle_LeftMenu}">
+                            <i:Interaction.Triggers>
+                                <i:EventTrigger EventName="Click">
+                                    <i:InvokeCommandAction Command="{Binding Btn_ChangePassword}" />
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                        </MenuItem>
+                        <MenuItem Focusable="False"
+                                  x:Name="Logout"
+                                  Header="{DynamicResource Logout}"
+                                  Style="{StaticResource MenuItemStyle_LeftMenu}">
+                            <i:Interaction.Triggers>
+                                <i:EventTrigger EventName="Click">
+                                    <i:InvokeCommandAction Command="{Binding Btn_Logout}" />
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                        </MenuItem>
+                    </ContextMenu>
+                </Button.ContextMenu>
+                <Button.Content>
+                    <StackPanel Width="250"
+                                Height="44"
+                                Margin="0,0,0,0"
+                                Orientation="Horizontal">
+                        <Border Width="44"
+                                Height="44"
+                                Margin="0,0,10,0"
+                                HorizontalAlignment="Left"
+                                Background="#41464b"
+                                CornerRadius="44">
+                            <StackPanel HorizontalAlignment="Center"
+                                        VerticalAlignment="Center">
+                                <Image Width="24"
+                                       Height="24"
+                                       Margin="0,0,0,0"
+                                       Source="pack://application:,,,/Images/user_single.png" />
+                            </StackPanel>
+                        </Border>
+                        <TextBlock x:Name="Username"
+                                   VerticalAlignment="Center"
+                                   FontFamily="Roboto"
+                                   FontSize="15"
+                                   Foreground="#111111"
+                                   Text="{Binding Username}" />
+                    </StackPanel>
+                </Button.Content>
+            </Button>
+            
+            
+        </StackPanel>
+        
         <StackPanel Canvas.Right="0"
                     Width="250"
                     HorizontalAlignment="Right"
                     VerticalAlignment="Center"
                     Orientation="Horizontal">
-            <Button Name="main_btnFullScreen"
-                    Width="56"
-                    Height="56"
-                    Background="#FFFFFF"
-                    Margin="10,0,0,0"
-                    Style="{StaticResource ButtonStyleNotRadius_Square}"
-                    Click="main_btnFullScreen_Click">
-                <Image Width="23"
-                       Height="23"
-                       Source="pack://application:,,,/Images/fullscreen-double.png" />
-            </Button>
+            <TextBlock Width="56"
+                       Height="56"
+                       Background="#FFFFFF"
+                       Margin="10,0,0,0">
+            </TextBlock>
             <Button x:Name="btnMinimize"
                     Width="56"
                     Background="#FFFFFF"
@@ -152,7 +299,7 @@
                     Background="#FFFFFF"
                     Height="56"
                     Style="{StaticResource ButtonStyleNotRadius_Square}"
-                    Click="Button_Click">
+                    Click="btnCloseApp_Click">
                 <Image Width="24"
                        Height="24"
                        Source="pack://application:,,,/Images/close24px.png" />

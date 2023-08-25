@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using XNKApp.UserControls;
 using XNKApp.ViewModels.Commands;
 
 namespace XNKApp.ViewModels
@@ -10,7 +11,7 @@ namespace XNKApp.ViewModels
     public class SearchTabModels : BaseViewModel
     {
         private string _searchString = String.Empty;
-
+        public SearchTab SearchTab { get; set; }
         public string SearchString
         {
             get { return _searchString; }

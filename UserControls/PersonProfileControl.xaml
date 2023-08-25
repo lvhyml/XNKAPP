@@ -1,0 +1,472 @@
+﻿<UserControl x:Class="XNKApp.UserControls.PersonProfileControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:XNKApp.UserControls"
+             mc:Ignorable="d"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             xmlns:i="http://schemas.microsoft.com/xaml/behaviors"
+             xmlns:Convert="clr-namespace:XNKApp.Utils"
+             Name="person_profile_control"
+             Background="#FFFFFF"
+             MinHeight="720"
+             MinWidth="1280">
+    <UserControl.Resources>
+        <Convert:Converter x:Key="Converters"></Convert:Converter>
+    </UserControl.Resources>
+    <Border BorderBrush="#a1a1a1"
+            CornerRadius="5"
+            BorderThickness="1 1 1 1">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="56"></RowDefinition>
+                <RowDefinition Height="1"></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition Height="128"></RowDefinition>
+            </Grid.RowDefinitions>
+            <Grid Grid.Row="0"
+                  Margin="10">
+                <TextBlock Text="{DynamicResource Profile_Account}"
+                           FontSize="18"
+                           FontWeight="Bold"
+                           VerticalAlignment="Center">
+                </TextBlock>
+            </Grid>
+            <StackPanel Grid.Row="1"
+                        Background="#a1a1a1">
+            </StackPanel>
+            <Border Margin="10"
+                    BorderBrush="#a1a1a1"
+                    CornerRadius="8"
+                    BorderThickness="1 1 1 1"
+                    Grid.Row="2">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="56"></RowDefinition>
+                        <RowDefinition Height="1"></RowDefinition>
+                        <RowDefinition></RowDefinition>
+                    </Grid.RowDefinitions>
+                    <Grid Grid.Row="0"
+                          Margin="10">
+                        <TextBlock Text="{DynamicResource Personal_Information}"
+                                   FontWeight="Bold"
+                                   FontSize="22"
+                                   FontFamily="Inter">
+                        </TextBlock>
+                    </Grid>
+                    <StackPanel Grid.Row="1"
+                                Background="#a1a1a1"></StackPanel>
+
+
+                    <Grid Grid.Row="2">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"></ColumnDefinition>
+                            <ColumnDefinition Width="2*"></ColumnDefinition>
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition></RowDefinition>
+                            <RowDefinition></RowDefinition>
+                            <RowDefinition></RowDefinition>
+                            <RowDefinition MinHeight="150"></RowDefinition>
+                        </Grid.RowDefinitions>
+                        <TextBlock Grid.Row="0"
+                                   Margin="5 0 0 0"
+                                   FontSize="20"
+                                   VerticalAlignment="Center"
+                                   HorizontalAlignment="Left"
+                                   Text="{DynamicResource Customer_Code}"
+                                   Grid.Column="0">
+                        </TextBlock>
+                        <TextBlock Grid.Row="0"
+                                   HorizontalAlignment="Left"
+                                   FontSize="20"
+                                   Margin="5 0 0 0"
+                                   VerticalAlignment="Center"
+                                   Grid.Column="1"
+                                   FontWeight="Bold"
+                                   Text="{Binding Profile_id}">
+                        </TextBlock>
+                        <TextBlock Grid.Row="1"
+                                   Margin="5 0 0 0"
+                                   FontSize="20"
+                                   VerticalAlignment="Center"
+                                   HorizontalAlignment="Left"
+                                   Text="{DynamicResource FullNameP}"
+                                   Grid.Column="0">
+                        </TextBlock>
+                        <TextBlock Grid.Row="1"
+                                   HorizontalAlignment="Left"
+                                   FontSize="20"
+                                   Margin="5 0 0 0"
+                                   VerticalAlignment="Center"
+                                   Grid.Column="1"
+                                   FontWeight="Bold"
+                                   Text="{Binding Username}">
+                        </TextBlock>
+                        <TextBlock Grid.Row="2"
+                                   Margin="5 0 0 0"
+                                   FontSize="20"
+                                   VerticalAlignment="Center"
+                                   HorizontalAlignment="Left"
+                                   Text="{DynamicResource Email}"
+                                   Grid.Column="0">
+                        </TextBlock>
+                        <TextBlock Grid.Row="2"
+                                   HorizontalAlignment="Left"
+                                   FontSize="20"
+                                   Margin="5 0 0 0"
+                                   VerticalAlignment="Center"
+                                   Grid.Column="1"
+                                   FontWeight="Bold"
+                                   Text="{Binding Email}">
+                        </TextBlock>
+                        <TextBlock Grid.Row="3"
+                                   Margin="5 10 0 0"
+                                   FontSize="20"
+                                   VerticalAlignment="Top"
+                                   HorizontalAlignment="Left"
+                                   Text="{DynamicResource Avatar}"
+                                   Grid.Column="0">
+                        </TextBlock>
+                        <Grid Grid.Row="3"
+                              VerticalAlignment="Bottom"
+                              Margin="5 0 0 0"
+                              Height="auto"
+                              Grid.Column="1">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="auto"></RowDefinition>
+                                <RowDefinition Height="auto"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Border Name="ReceiverColor"
+                                    BorderBrush="#FF96B2E4"
+                                    BorderThickness="0"
+                                    HorizontalAlignment="Left"
+                                    Width="71"
+                                    Height="72"
+                                    Margin="5"
+                                    VerticalAlignment="Center"
+                                    Grid.Row="0"
+                                    CornerRadius="100">
+                                <Grid>
+                                    <Border Name="Mask"
+                                            Background="White"
+                                            BorderBrush="#FF3B5998"
+                                            BorderThickness="0"
+                                            CornerRadius="100">
+                                    </Border>
+                                    <StackPanel>
+                                        <Image Name="Receiver"
+                                               Source="/Images/avatar.png" />
+                                        <StackPanel.OpacityMask>
+                                            <VisualBrush Visual="{Binding ElementName=Mask}" />
+                                        </StackPanel.OpacityMask>
+                                    </StackPanel>
+                                </Grid>
+                            </Border>
+                            <Button Name="btn_change_avatar"
+                                    Grid.Row="1"
+                                    VerticalAlignment="Center"
+                                    HorizontalAlignment="Left"
+                                    Height="21"
+                                    Margin="5"
+                                    Width="71"
+                                    Background="#0D7ADE"
+                                    Click="btn_change_avatar_Click"
+                                    Style="{StaticResource ButtonStyle_HeaderMenu}"
+                                    ToolTip="{DynamicResource Upload}">
+                                <Button.Resources>
+                                    <Style TargetType="{x:Type Border}">
+                                        <Setter Property="CornerRadius"
+                                                Value="10" />
+                                        <Setter Property="BorderThickness"
+                                                Value="1 1 1 1" />
+                                        <Setter Property="BorderBrush"
+                                                Value="#0D7ADE" />
+                                    </Style>
+                                </Button.Resources>
+                                <Button.Content>
+                                    <TextBlock Text="{DynamicResource Upload}"
+                                               FontSize="14"
+                                               HorizontalAlignment="Center"
+                                               VerticalAlignment="Center"
+                                               Foreground="White">
+                                    </TextBlock>
+                                </Button.Content>
+                            </Button>
+                        </Grid>
+                    </Grid>
+                </Grid>
+            </Border>
+            <Border Margin="10"
+                    BorderBrush="#a1a1a1"
+                    CornerRadius="8"
+                    BorderThickness="1 1 1 1"
+                    Grid.Row="3">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="56"></RowDefinition>
+                        <RowDefinition Height="1"></RowDefinition>
+                        <RowDefinition></RowDefinition>
+                    </Grid.RowDefinitions>
+                    <Grid Grid.Row="0"
+                          Margin="10">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition></ColumnDefinition>
+                            <ColumnDefinition Width="64"></ColumnDefinition>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="{DynamicResource Contact_Information}"
+                                   FontWeight="Bold"
+                                   FontSize="22"
+                                   Grid.Column="0"
+                                   FontFamily="Inter">
+                        </TextBlock>
+
+                        <Button Name="btn_edit_contact_info"
+                                Grid.Column="1"
+                                Width="64"
+                                Height="36"
+                                Background="#0D7ADE"
+                                Click="btn_edit_contact_info_Click"
+                                Style="{StaticResource ButtonStyle_HeaderMenu}"
+                                ToolTip="{DynamicResource Edit}">
+                            <Button.Resources>
+                                <Style TargetType="{x:Type Border}">
+                                    <Setter Property="CornerRadius"
+                                            Value="20" />
+                                    <Setter Property="BorderThickness"
+                                            Value="1 1 1 1" />
+                                    <Setter Property="BorderBrush"
+                                            Value="#0D7ADE" />
+                                </Style>
+                            </Button.Resources>
+                            <Button.Content>
+                                <TextBlock Text="{DynamicResource Edit}"
+                                           FontSize="14"
+                                           HorizontalAlignment="Center"
+                                           VerticalAlignment="Center"
+                                           Foreground="White">
+                                </TextBlock>
+                            </Button.Content>
+                        </Button>
+                    </Grid>
+                    <StackPanel Grid.Row="1"
+                                Background="#a1a1a1"></StackPanel>
+
+                    <Grid Grid.Row="2">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"></ColumnDefinition>
+                            <ColumnDefinition Width="2*"></ColumnDefinition>
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition></RowDefinition>
+                            <RowDefinition></RowDefinition>
+                            <RowDefinition></RowDefinition>
+                            <RowDefinition></RowDefinition>
+                        </Grid.RowDefinitions>
+                        <TextBlock Grid.Row="0"
+                                   Margin="5 0 0 0"
+                                   FontSize="20"
+                                   VerticalAlignment="Center"
+                                   HorizontalAlignment="Left"
+                                   Text="{DynamicResource Country}"
+                                   Grid.Column="0">
+                        </TextBlock>
+                        <TextBlock Grid.Row="0"
+                                   x:Name="tbl_country"
+                                   HorizontalAlignment="Left"
+                                   FontSize="20"
+                                   Margin="5 0 0 0"
+                                   VerticalAlignment="Center"
+                                   Grid.Column="1"
+                                   Visibility="Visible"
+                                   IsEnabled="False"
+                                   FontWeight="Bold"
+                                   Text="{Binding Country}">
+                        </TextBlock>
+                        <TextBox Grid.Row="0"
+                                 x:Name="tbx_country"
+                                 HorizontalAlignment="Left"
+                                 FontSize="20"
+                                 Margin="5 0 0 0"
+                                 MinWidth="1280"
+                                 Visibility="Hidden"
+                                 TextChanged="tbx_country_TextChanged"
+                                 VerticalAlignment="Center"
+                                 materialDesign:TextFieldAssist.DecorationVisibility="Visible"
+                                 Grid.Column="1"
+                                 FontWeight="Bold"
+                                 Text="{Binding Country}">
+                        </TextBox>
+
+                        <TextBlock Grid.Row="1"
+                                   Margin="5 0 0 0"
+                                   FontSize="20"
+                                   VerticalAlignment="Center"
+                                   HorizontalAlignment="Left"
+                                   Text="{DynamicResource Address}"
+                                   Grid.Column="0">
+                        </TextBlock>
+                        <TextBlock Grid.Row="1"
+                                   HorizontalAlignment="Left"
+                                   FontSize="20"
+                                   Margin="5 0 0 0"
+                                   x:Name="tbl_addres"
+                                   IsEnabled="False"
+                                   VerticalAlignment="Center"
+                                   Grid.Column="1"
+                                   Visibility="Visible"
+                                   FontWeight="Bold"
+                                   Text="{Binding Address}">
+                        </TextBlock>
+                        <TextBox Grid.Row="1"
+                                 HorizontalAlignment="Left"
+                                 x:Name="tbx_addres"
+                                 MinWidth="1280"
+                                 FontSize="20"
+                                 TextChanged="tbx_addres_TextChanged"
+                                 Margin="5 0 0 0"
+                                 Visibility="Hidden"
+                                 VerticalAlignment="Center"
+                                 materialDesign:TextFieldAssist.DecorationVisibility="Visible"
+                                 Grid.Column="1"
+                                 FontWeight="Bold"
+                                 Text="{Binding Address}">
+                        </TextBox>
+                        <TextBlock Grid.Row="2"
+                                   Margin="5 0 0 0"
+                                   FontSize="20"
+                                   VerticalAlignment="Center"
+                                   HorizontalAlignment="Left"
+                                   Text="{DynamicResource PhoneP}"
+                                   Grid.Column="0">
+                        </TextBlock>
+                        <TextBlock Grid.Row="2"
+                                   HorizontalAlignment="Left"
+                                   FontSize="20"
+                                   x:Name="tbl_phone"
+                                   Margin="5 0 0 0"
+                                   Visibility="Visible"
+                                   VerticalAlignment="Center"
+                                   Grid.Column="1"
+                                   FontWeight="Bold"
+                                   Text="{Binding Phone}">
+                        </TextBlock>
+                        <TextBox Grid.Row="2"
+                                 HorizontalAlignment="Left"
+                                 FontSize="20"
+                                 x:Name="tbx_phone"
+                                 MinWidth="1280"
+                                 Margin="5 0 0 0"
+                                 TextChanged="tbx_phone_TextChanged"
+                                 Visibility="Hidden"
+                                 VerticalAlignment="Center"
+                                 materialDesign:TextFieldAssist.DecorationVisibility="Visible"
+                                 Grid.Column="1"
+                                 FontWeight="Bold"
+                                 Text="{Binding Phone}">
+                        </TextBox>
+                        <TextBlock Grid.Row="3"
+                                   Margin="5 0 0 0"
+                                   FontSize="20"
+                                   VerticalAlignment="Center"
+                                   HorizontalAlignment="Left"
+                                   Text="{DynamicResource Sex}"
+                                   Grid.Column="0">
+                        </TextBlock>
+                        <TextBlock Grid.Row="3"
+                                   HorizontalAlignment="Left"
+                                   FontSize="20"
+                                   x:Name="tbl_sex"
+                                   Margin="5 0 0 0"
+                                   VerticalAlignment="Center"
+                                   Visibility="Visible"
+                                   Grid.Column="1"
+                                   FontWeight="Bold"
+                                   Text="{Binding Sex}">
+                        </TextBlock>
+                        <TextBox Grid.Row="3"
+                                 x:Name="tbx_sex"
+                                 HorizontalAlignment="Left"
+                                 FontSize="20"
+                                 MinWidth="1280"
+                                 Visibility="Hidden"
+                                 TextChanged="tbx_sex_TextChanged"
+                                 Margin="5 0 0 0"
+                                 materialDesign:TextFieldAssist.DecorationVisibility="Visible"
+                                 VerticalAlignment="Center"
+                                 Grid.Column="1"
+                                 FontWeight="Bold"
+                                 Text="{Binding Sex}">
+                        </TextBox>
+                    </Grid>
+                </Grid>
+            </Border>
+            <Grid Grid.Row="4"
+                  x:Name="grid_edit_button"
+                  Visibility="Hidden"
+                  Margin="10">
+                <StackPanel Orientation="Horizontal">
+                    <Button Name="btn_save_contact_info"
+                            Grid.Column="1"
+                            Width="168"
+                            Height="49"
+                            Margin="20 0 0 0"
+                            Background="#0D7ADE"
+                            Click="btn_save_contact_info_Click"
+                            Style="{StaticResource ButtonStyle_HeaderMenu}"
+                            ToolTip="{DynamicResource Search}">
+                        <Button.Resources>
+                            <Style TargetType="{x:Type Border}">
+                                <Setter Property="CornerRadius"
+                                        Value="10" />
+                                <Setter Property="BorderThickness"
+                                        Value="1 1 1 1" />
+                                <Setter Property="BorderBrush"
+                                        Value="#0D7ADE" />
+                            </Style>
+                        </Button.Resources>
+                        <Button.Content>
+                            <TextBlock Text="{DynamicResource Save}"
+                                       FontSize="14"
+                                       HorizontalAlignment="Center"
+                                       VerticalAlignment="Center"
+                                       Foreground="White">
+                            </TextBlock>
+                        </Button.Content>
+                    </Button>
+
+                    <Button Name="btn_cancel_contact_info"
+                            Grid.Column="1"
+                            Width="168"
+                            Height="49"
+                            Margin="20 0 0 0"
+                            Background="#0D7ADE"
+                            Click="btn_cancel_contact_info_Click"
+                            Style="{StaticResource ButtonStyle_HeaderMenu}"
+                            ToolTip="{DynamicResource Search}">
+                        <Button.Resources>
+                            <Style TargetType="{x:Type Border}">
+                                <Setter Property="CornerRadius"
+                                        Value="10" />
+                                <Setter Property="BorderThickness"
+                                        Value="1 1 1 1" />
+                                <Setter Property="BorderBrush"
+                                        Value="#0D7ADE" />
+                            </Style>
+                        </Button.Resources>
+                        <Button.Content>
+                            <TextBlock Text="{DynamicResource Cancel}"
+                                       FontSize="14"
+                                       HorizontalAlignment="Center"
+                                       VerticalAlignment="Center"
+                                       Foreground="White">
+                            </TextBlock>
+                        </Button.Content>
+                    </Button>
+                </StackPanel>
+            </Grid>
+        </Grid>
+    </Border>
+</UserControl>

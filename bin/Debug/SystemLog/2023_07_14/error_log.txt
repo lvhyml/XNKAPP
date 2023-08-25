@@ -1,0 +1,12 @@
+10:13:03.576:	showWarningNotification
+ Tài khoản hết lượt tra cứu. Liên hệ quản trị viên nâng cấp gói tài khoản để sử dụng thêm.
+
+
+10:13:45.916:	showWarningNotification
+ Tài khoản hết lượt tra cứu. Liên hệ quản trị viên nâng cấp gói tài khoản để sử dụng thêm.
+
+
+16:53:47.459:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+

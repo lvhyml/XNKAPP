@@ -1,0 +1,92 @@
+14:16:20.099:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+14:16:28.588:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+14:16:34.301:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+14:17:04.395:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+14:48:55.854:	showErrorNotification
+ Thêm mới thất bại
+
+
+14:51:51.871:	showErrorNotification
+ Thêm mới thất bại
+
+
+14:59:57.476:	showErrorNotification
+ Thêm mới thất bại
+
+
+15:01:02.901:	showErrorNotification
+ Thêm mới thất bại
+
+
+15:02:45.425:	showErrorNotification
+ Thêm mới thất bại
+
+
+15:04:33.040:	showErrorNotification
+ Thêm mới thất bại
+
+
+15:07:28.765:	showErrorNotification
+ Thêm mới thất bại
+
+
+15:26:56.479:	showErrorNotification
+ Thêm mới thất bại
+
+
+15:27:31.238:	showErrorNotification
+ Thêm mới thất bại
+
+
+15:30:13.870:	showErrorNotification
+ Thêm mới thất bại
+
+
+15:40:47.821:	showErrorNotification
+ Thêm mới thất bại
+
+
+16:07:11.855:	showErrorNotification
+ Thêm mới thất bại
+
+
+16:07:34.350:	showErrorNotification
+ Thêm mới thất bại
+
+
+16:19:11.372:	showErrorNotification
+ Thêm mới thất bại
+
+
+16:19:34.278:	showErrorNotification
+ Thêm mới thất bại
+
+
+16:20:19.779:	showErrorNotification
+ Thêm mới thất bại
+
+
+16:22:20.669:	showErrorNotification
+ Thêm mới thất bại
+
+
+16:22:32.549:	showErrorNotification
+ Thêm mới thất bại
+
+
+16:23:30.030:	showErrorNotification
+ Thêm mới thất bại
+
+

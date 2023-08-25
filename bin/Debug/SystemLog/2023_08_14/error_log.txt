@@ -1,0 +1,110 @@
+09:36:52.316:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+09:37:00.151:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+09:37:02.309:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+09:37:03.355:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+09:37:04.848:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+09:37:05.527:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+09:39:52.817:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+09:40:09.312:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+09:41:18.852:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+09:41:37.430:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+09:41:58.034:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+09:42:09.061:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+09:44:22.739:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+09:44:27.613:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+09:44:30.112:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+09:45:45.270:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+09:45:53.201:	showErrorNotification
+ System.Exception: Exception of type 'System.Exception' was thrown.
+   at XNKApp.Utils.HttpClientHelper`1.Post(Uri baseAddress, String apiLink, Object param) in C:\Software\NIW\Project_XNK\XNKApp\Utils\HttpClientHelper.cs:line 184
+   at XNKApp.UserControls.ProductUserAddControl.btn_delete_Click(Object sender, RoutedEventArgs e) in C:\Software\NIW\Project_XNK\XNKApp\UserControls\ProductUserAddControl.xaml.cs:line 94
+
+
+09:57:02.266:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+10:27:36.045:	showErrorNotification
+ Chưa nhập thông tin!
+
+

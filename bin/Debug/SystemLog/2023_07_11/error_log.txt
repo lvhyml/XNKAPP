@@ -1,0 +1,92 @@
+08:55:16.588:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:01:33.366:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:03:04.468:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:03:40.704:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:04:21.903:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:05:04.207:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:05:37.245:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:06:20.471:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:06:37.427:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:07:07.894:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:07:21.750:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:08:39.656:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:09:38.009:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:10:21.386:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:11:38.619:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:17:44.672:	showWarningNotification
+ Internal Server Error
+
+
+09:18:53.226:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:19:16.415:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:19:59.160:	showWarningNotification
+ Exception of type 'System.Exception' was thrown.
+
+
+09:21:04.485:	showWarningNotification
+ Tài khoản hết hạn sử dụng
+
+
+09:22:35.509:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+12:09:32.165:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+13:51:27.428:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+

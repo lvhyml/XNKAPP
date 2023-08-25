@@ -1,0 +1,52 @@
+09:34:12.660:	showWarningNotification
+ Địa chỉ máy không hợp lệ.
+
+
+09:34:34.125:	showWarningNotification
+ Địa chỉ máy không hợp lệ.
+
+
+09:46:17.325:	showWarningNotification
+ Địa chỉ máy không hợp lệ.
+
+
+10:05:19.852:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+14:25:10.960:	showWarningNotification
+ Địa chỉ máy không hợp lệ.
+
+
+14:28:27.058:	showWarningNotification
+ Tài khoản hết lượt tra cứu. Liên hệ quản trị viên nâng cấp gói tài khoản để sử dụng thêm.
+
+
+14:31:41.020:	showWarningNotification
+ Tài khoản hết lượt tra cứu. Liên hệ quản trị viên nâng cấp gói tài khoản để sử dụng thêm.
+
+
+14:34:17.622:	showWarningNotification
+ Tài khoản hết lượt tra cứu. Liên hệ quản trị viên nâng cấp gói tài khoản để sử dụng thêm.
+
+
+14:37:15.849:	showWarningNotification
+ Tài khoản hết lượt tra cứu. Liên hệ quản trị viên nâng cấp gói tài khoản để sử dụng thêm.
+
+
+14:37:28.780:	showWarningNotification
+ Tài khoản hết lượt tra cứu. Liên hệ quản trị viên nâng cấp gói tài khoản để sử dụng thêm.
+
+
+14:37:34.802:	showWarningNotification
+ Tài khoản hết lượt tra cứu. Liên hệ quản trị viên nâng cấp gói tài khoản để sử dụng thêm.
+
+
+14:39:03.812:	showWarningNotification
+ Tài khoản hết lượt tra cứu. Liên hệ quản trị viên nâng cấp gói tài khoản để sử dụng thêm.
+
+
+14:51:39.030:	showWarningNotification
+ Tài khoản hết lượt tra cứu. Liên hệ quản trị viên nâng cấp gói tài khoản để sử dụng thêm.
+
+

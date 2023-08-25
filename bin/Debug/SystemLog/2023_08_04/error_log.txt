@@ -1,0 +1,32 @@
+10:46:40.730:	showErrorNotification
+ Có kí tự không hợp lệ. Hãy nhập số!
+
+
+10:46:40.795:	showErrorNotification
+ Có kí tự không hợp lệ. Hãy nhập số!
+
+
+10:46:40.796:	showErrorNotification
+ Có kí tự không hợp lệ. Hãy nhập số!
+
+
+10:50:53.118:	showErrorNotification
+ Có kí tự không hợp lệ. Hãy nhập số!
+
+
+10:52:21.621:	showErrorNotification
+ Có kí tự không hợp lệ. Hãy nhập số!
+
+
+14:14:40.918:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+14:14:48.521:	showErrorNotification
+ Chưa nhập thông tin!
+
+
+17:51:06.819:	showErrorNotification
+ Chưa nhập thông tin!
+
+

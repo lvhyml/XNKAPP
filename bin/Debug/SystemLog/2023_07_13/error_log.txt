@@ -1,0 +1,74 @@
+09:04:30.829:	showWarningNotification
+ System.Windows.Markup.XamlParseException: 'The invocation of the constructor on type 'XNKApp.UserControls.SearchTab' that matches the specified binding constraints threw an exception.' Line number '49' and line position '18'. ---> System.TypeInitializationException: The type initializer for 'XNKApp.UserControls.SearchTab' threw an exception. ---> System.ArgumentException: 'Min' property was already registered by 'SearchTab'.
+   at System.Windows.DependencyProperty.RegisterCommon(String name, Type propertyType, Type ownerType, PropertyMetadata defaultMetadata, ValidateValueCallback validateValueCallback)
+   at System.Windows.DependencyProperty.Register(String name, Type propertyType, Type ownerType, PropertyMetadata typeMetadata, ValidateValueCallback validateValueCallback)
+   at System.Windows.DependencyProperty.Register(String name, Type propertyType, Type ownerType, PropertyMetadata typeMetadata)
+   at XNKApp.UserControls.SearchTab..cctor() in C:\Software\NIW\Project_XNK\XNKApp\UserControls\SearchTab.xaml.cs:line 46
+   --- End of inner exception stack trace ---
+   at XNKApp.UserControls.SearchTab..ctor()
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at XNKApp.MainWindow.InitializeComponent() in C:\Software\NIW\Project_XNK\XNKApp\MainWindow.xaml:line 1
+   at XNKApp.MainWindow..ctor() in C:\Software\NIW\Project_XNK\XNKApp\MainWindow.xaml.cs:line 30
+   at XNKApp.ViewModels.LoginViewModel.<>c__DisplayClass60_0.<Login>b__1(Object o, RunWorkerCompletedEventArgs ea) in C:\Software\NIW\Project_XNK\XNKApp\ViewModels\LoginViewModel.cs:line 192
+
+
+10:20:48.570:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:46:02.295:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:46:14.726:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:46:56.132:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:48:20.631:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:49:11.984:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:49:57.045:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:51:31.259:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:51:43.224:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:52:03.461:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:52:55.837:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:53:30.119:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+11:57:45.429:	showWarningNotification
+ Email hoặc mật khẩu không chính xác.
+
+
+15:16:25.903:	showWarningNotification
+ Địa chỉ máy không hợp lệ.
+
+

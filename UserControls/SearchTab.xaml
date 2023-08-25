@@ -6,314 +6,1280 @@
              xmlns:local="clr-namespace:XNKApp.UserControls"
              xmlns:Controls="http://metro.mahapps.com/winfx/xaml/controls"
              mc:Ignorable="d"
+             xmlns:Chart="clr-namespace:XNKApp.ChartControl"
+             xmlns:loading="clr-namespace:LoadingIndicators.WPF;assembly=LoadingIndicators.WPF"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
              Background="#FFFFFF"
+             xmlns:dvc="clr-namespace:System.Windows.Controls.DataVisualization.Charting;assembly=System.Windows.Controls.DataVisualization.Toolkit"
+             xmlns:controls="using:Microsoft.Toolkit.Wpf.UI.Controls"
+             xmlns:local1="clr-namespace:XNKApp.RangeSlide"
+             xmlns:DV="clr-namespace:System.Windows.Controls.DataVisualization;assembly=System.Windows.Controls.DataVisualization.Toolkit"
+             xmlns:DVC="clr-namespace:System.Windows.Controls.DataVisualization.Charting;assembly=System.Windows.Controls.DataVisualization.Toolkit"
              MinHeight="800"
              MinWidth="1280">
+
     <Grid>
-        <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="*"></ColumnDefinition>
-            <ColumnDefinition Width="1"></ColumnDefinition>
-            <ColumnDefinition Width="3*"></ColumnDefinition>
-            <ColumnDefinition Width="1"></ColumnDefinition>
-            <ColumnDefinition Width="2*"></ColumnDefinition>
-        </Grid.ColumnDefinitions>
-
-        <Grid Grid.Column="0">
-            <Grid.RowDefinitions>
-                <RowDefinition Height="56"></RowDefinition>
-                <RowDefinition Height="*"></RowDefinition>
-                <RowDefinition Height="2*"></RowDefinition>
-                <RowDefinition Height="2*"></RowDefinition>
-                <RowDefinition Height="3*"></RowDefinition>
-                <RowDefinition Height="2*"></RowDefinition>
-            </Grid.RowDefinitions>
-            <Grid Grid.Row="0"
-                  Margin="5 10 5 10">
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition></ColumnDefinition>
-                    <ColumnDefinition></ColumnDefinition>
-                </Grid.ColumnDefinitions>
-                <TextBlock Text="Bộ lọc"
-                           Grid.Column="0"
-                           FontFamily="Inter"
-                           Margin="5"
-                           FontWeight="Bold"
-                           HorizontalAlignment="Left"
-                           VerticalAlignment="Center"
-                           Foreground="#949494"
-                           FontSize="18">
-                </TextBlock>
-                <TextBlock Text="Xóa lọc"
-                           Grid.Column="1"
-                           Margin="5"
-                           FontFamily="Inter"
-                           HorizontalAlignment="Right"
-                           VerticalAlignment="Center"
-                           Foreground="#949494"
-                           FontSize="18">
-                </TextBlock>
-            </Grid>
-            <Grid Grid.Row="1"
-                  Margin="5 10 5 10">
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="*"></RowDefinition>
-                    <RowDefinition Height="2*"></RowDefinition>
-                </Grid.RowDefinitions>
-                <TextBlock Text="Quốc gia"
-                           Grid.Row="0"
-                           FontFamily="Inter"
-                           Margin="5"
-                           FontWeight="Bold"
-                           HorizontalAlignment="Left"
-                           VerticalAlignment="Center"
-                           Foreground="#525252"
-                           FontSize="16">
-                </TextBlock>
-            </Grid>
-            <Grid Grid.Row="2"
-                  Margin="5 10 5 10">
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="*"></RowDefinition>
-                    <RowDefinition Height="2*"></RowDefinition>
-                </Grid.RowDefinitions>
-                <TextBlock Text="Lĩnh vực"
-                           Grid.Row="0"
-                           FontFamily="Inter"
-                           Margin="5"
-                           FontWeight="Bold"
-                           HorizontalAlignment="Left"
-                           VerticalAlignment="Center"
-                           Foreground="#525252"
-                           FontSize="16">
-                </TextBlock>
-            </Grid>
-            <Grid Grid.Row="3"
-                  Margin="5 10 5 10">
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="*"></RowDefinition>
-                    <RowDefinition Height="2*"></RowDefinition>
-                </Grid.RowDefinitions>
-                <TextBlock Text="Quy mô"
-                           Grid.Row="0"
-                           FontFamily="Inter"
-                           Margin="5"
-                           FontWeight="Bold"
-                           HorizontalAlignment="Left"
-                           VerticalAlignment="Center"
-                           Foreground="#525252"
-                           FontSize="16">
-                </TextBlock>
-                <StackPanel Grid.Row="1">
-                    <Controls:RangeSlider x:Name="xxx"
-                                          Minimum="0"
-                                          Maximum="1000000"
-                                          AutoToolTipPlacement="TopLeft"
-                                          AutoToolTipPrecision="2"
-                                          MoveWholeRange="True"
-                                          IsSnapToTickEnabled="True"
-                                          IsMoveToPointEnabled="True"
-                                          ExtendedMode="True">
-                    </Controls:RangeSlider>
-                </StackPanel>
-            </Grid>
-            <Grid Grid.Row="4"
-                  Margin="5 10 5 10">
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="*"></RowDefinition>
-                    <RowDefinition Height="2*"></RowDefinition>
-                </Grid.RowDefinitions>
-                <TextBlock Text="Sản phẩm"
-                           Grid.Row="0"
-                           FontFamily="Inter"
-                           Margin="5"
-                           FontWeight="Bold"
-                           HorizontalAlignment="Left"
-                           VerticalAlignment="Center"
-                           Foreground="#525252"
-                           FontSize="16">
-                </TextBlock>
-            </Grid>
-            <Grid Grid.Row="5"
-                  Margin="5 10 5 10">
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="*"></RowDefinition>
-                    <RowDefinition Height="2*"></RowDefinition>
-                </Grid.RowDefinitions>
-                <TextBlock Text="Chứng nhận sản phẩm"
-                           Grid.Row="0"
-                           FontFamily="Inter"
-                           Margin="5"
-                           FontWeight="Bold"
-                           HorizontalAlignment="Left"
-                           VerticalAlignment="Center"
-                           Foreground="#525252"
-                           FontSize="16">
-                </TextBlock>
-            </Grid>
-
-        </Grid>
-
-        <StackPanel Grid.Column="1"
-                    Width="12"
-                    Background="#ADADAD" />
-
-        <Grid Grid.Column="2">
-            <Grid.RowDefinitions>
-                <RowDefinition Height="auto"></RowDefinition>
-                <RowDefinition Height="*"
-                               MinHeight="150"></RowDefinition>
-            </Grid.RowDefinitions>
-            <StackPanel x:Name="spLeftSearchBox"
-                        Margin="10 10 10 10"
-                        Grid.Row="0">
-
-                <Border Height="56"
-                        HorizontalAlignment="Stretch"
-                        CornerRadius="28"
-                        Background="#ECE6F0">
-                    <Grid Margin="3">
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="56" />
-                            <ColumnDefinition Width="*"
-                                              MinWidth="150" />
-                            <ColumnDefinition Width="56" />
-                        </Grid.ColumnDefinitions>
-                        <Image Grid.Column="0"
-                               HorizontalAlignment="Center"
-                               Width="30"
-                               Height="24"
-                               Source="pack://application:,,,/Images/icon_tab.png" />
-
-                        <TextBox Grid.Column="1"
-                                 Margin="5"
-                                 FontSize="16"
-                                 Height="36"
-                                 x:Name="txt_Search"
-                                 VerticalAlignment="Center"
-                                 VerticalContentAlignment="Center"
-                                 KeyDown="txt_Search_KeyDown"
-                                 PreviewKeyDown="TextBox_PreviewKeyDown"
-                                 TextChanged="TextBox_TextChanged"
-                                 Background="#ECE6F0" />
-
-                        <Image HorizontalAlignment="Center"
-                               Width="30"
-                               Height="24"
-                               Grid.Column="2"
-                               Source="pack://application:,,,/Images/icon_search.png" />
-                    </Grid>
-                </Border>
-
+        <Grid x:Name="search_not_actived"
+              Visibility="Visible">
+            <StackPanel Orientation="Vertical">
+                <Image Source="/Images/waring.png"
+                       Margin="20"
+                       Height="150"
+                       VerticalAlignment="Top"></Image>
+                <TextBlock Text="{DynamicResource NotActive}"
+                           FontSize="24"
+                           HorizontalAlignment="Center"
+                           FontWeight="Bold"></TextBlock>
             </StackPanel>
-            <Grid Margin="10 10 10 10"
-                  Grid.Row="1">
-                <ListView x:Name="lv_item_card"
-                          Grid.Row="1"
-                          Margin="5,5,5,5"
-                          HorizontalAlignment="Stretch"
-                          SelectionChanged="listViewItem_SelectionChanged">
-                    <ListView.ItemTemplate>
-                        <DataTemplate>
-                            <Border CornerRadius="28"
-                                    Margin="5">
-                                <Grid>
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="2*" />
-                                    </Grid.ColumnDefinitions>
-                                    <Grid Grid.Column="0">
-                                        <StackPanel VerticalAlignment="Center">
-                                            <Image Grid.Row="0"
-                                                   Margin="5"
-                                                   Source="pack://application:,,,/Images/avatar.png"
-                                                   Stretch="None" />
-                                        </StackPanel>
-                                    </Grid>
-                                    <Grid Grid.Column="1">
-                                        <Grid.RowDefinitions>
-                                            <RowDefinition></RowDefinition>
-                                            <RowDefinition></RowDefinition>
-                                            <RowDefinition></RowDefinition>
-                                        </Grid.RowDefinitions>
-                                        <TextBlock Grid.Row="0"
-                                                   x:Name="tb_username"
-                                                   Text="{Binding Nguoi_dai_dien}"
-                                                   FontSize="18"
-                                                   VerticalAlignment="Center"
-                                                   HorizontalAlignment="Left"
-                                                   FontStyle="Normal"
-                                                   Margin="5"
-                                                   TextWrapping="Wrap"
-                                                   FontFamily="Inter">
-                                        </TextBlock>
-                                        <TextBlock Grid.Row="1"
-                                                   x:Name="tb_phone"
-                                                   Text="{Binding So_dien_thoai}"
-                                                   FontSize="18"
-                                                   VerticalAlignment="Center"
-                                                   HorizontalAlignment="Left"
-                                                   FontStyle="Normal"
-                                                   Margin="5"
-                                                   TextWrapping="Wrap"
-                                                   FontFamily="Inter">
-                                        </TextBlock>
-                                    </Grid>
-                                </Grid>
-                            </Border>
-                        </DataTemplate>
-                    </ListView.ItemTemplate>
-                </ListView>
-            </Grid>
 
         </Grid>
+        <Grid x:Name="search_actived"
+              Visibility="Hidden">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+                <ColumnDefinition Width="1"></ColumnDefinition>
+                <ColumnDefinition Width="3*"></ColumnDefinition>
+                <ColumnDefinition Width="1"></ColumnDefinition>
+                <ColumnDefinition Width="2*"></ColumnDefinition>
+            </Grid.ColumnDefinitions>
 
-        <StackPanel Width="1"
-                    Grid.Column="3"
-                    Background="#ADADAD" />
-
-        <Grid Grid.Column="4">
-            <Grid.RowDefinitions>
-                <RowDefinition Height="*"></RowDefinition>
-                <RowDefinition Height="2*"></RowDefinition>
-            </Grid.RowDefinitions>
-            <Grid Grid.Row="0">
+            <Grid Grid.Column="0"
+                  x:Name="filter_menu"
+                  Visibility="Visible">
                 <Grid.RowDefinitions>
-                    <RowDefinition Height="auto"></RowDefinition>
-                    <RowDefinition Height="*"></RowDefinition>
-                    <RowDefinition Height="auto"></RowDefinition>
+                    <RowDefinition Height="3*"></RowDefinition>
+                    <RowDefinition Height="1.5*"></RowDefinition>
+                    <RowDefinition Height="1.5*"></RowDefinition>
+                    <RowDefinition Height="1.5*"></RowDefinition>
+                    <RowDefinition Height="5*"></RowDefinition>
+                    <RowDefinition Height="0.5*"></RowDefinition>
+                    <!--<RowDefinition Height="*"></RowDefinition>-->
                 </Grid.RowDefinitions>
-                <TextBlock Grid.Row="0"
-                           Margin="5 10 5 10"
-                           Text="Lượng mua"
-                           FontSize="14"></TextBlock>
-                <Grid Grid.Row="1"></Grid>
+                <Grid Grid.Row="0"
+                      Margin="5 10 5 10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"></RowDefinition>
+                        <RowDefinition Height="2*"></RowDefinition>
+                    </Grid.RowDefinitions>
+                    <Grid Grid.Row="0">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="{DynamicResource Country}"
+                                       FontFamily="Inter"
+                                       Margin="5"
+                                       FontWeight="Bold"
+                                       HorizontalAlignment="Center"
+                                       VerticalAlignment="Center"
+                                       Foreground="#525252"
+                                       FontSize="16">
+                            </TextBlock>
+                            <TextBlock x:Name="tbl_count_country"
+                                       FontFamily="Inter"
+                                       Margin="5"
+                                       FontWeight="Bold"
+                                       HorizontalAlignment="Center"
+                                       VerticalAlignment="Center"
+                                       Foreground="#525252"
+                                       FontSize="16">
 
-                <Grid Grid.Row="2">
-                    <Grid.ColumnDefinitions>
-                        <ColumnDefinition></ColumnDefinition>
-                        <ColumnDefinition></ColumnDefinition>
-                        <ColumnDefinition></ColumnDefinition>
-                        <ColumnDefinition></ColumnDefinition>
-                    </Grid.ColumnDefinitions>
-                    <TextBlock Grid.Column="0"
-                               Margin="5 10 5 10"
-                               Text="Lượng mua"
-                               FontSize="14"></TextBlock>
-                    <TextBlock Grid.Column="1"
-                               Margin="5 10 5 10"
-                               Text="Lượng mua"
-                               FontSize="14"></TextBlock>
-                    <TextBlock Grid.Column="2"
-                               Margin="5 10 5 10"
-                               Text="Lượng mua"
-                               FontSize="14"></TextBlock>
-                    <TextBlock Grid.Column="3"
-                               Margin="5 10 5 10"
-                               Text="Lượng mua"
-                               FontSize="14"></TextBlock>
+                            </TextBlock>
+                        </StackPanel>
+                        <Image HorizontalAlignment="Right"
+                               VerticalAlignment="Center"
+                               Height="20"
+                               Width="20"
+                               PreviewMouseDown="Country_PreviewMouseDown"
+                               Source="pack://application:,,,/Images/edit.png"></Image>
+                    </Grid>
+
+                    <Grid Grid.Row="1"
+                          x:Name="tbl_quoc_gia">
+                        <ScrollViewer Grid.Row="1"
+                                      VerticalScrollBarVisibility="Auto">
+                            <ItemsControl x:Name="ic_country">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Border Background="#0E4689"
+                                                Width="auto"
+                                                Height="36"
+                                                BorderThickness="1"
+                                                Margin="0 0 10 10"
+                                                Padding="10"
+                                                CornerRadius="10">
+                                            <Grid>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="2*"></ColumnDefinition>
+                                                    <ColumnDefinition Width="0"></ColumnDefinition>
+                                                    <ColumnDefinition Width="0"></ColumnDefinition>
+                                                </Grid.ColumnDefinitions>
+                                                <TextBlock Foreground="White"
+                                                           Text="{Binding Name}"
+                                                           FontWeight="Bold"
+                                                           Margin="0 0 5 0"
+                                                           HorizontalAlignment="Center"
+                                                           VerticalAlignment="Center">
+
+                                                </TextBlock>
+                                                <StackPanel Grid.Column="1"
+                                                            Background="White"></StackPanel>
+                                                <Button Grid.Column="2"
+                                                        Margin="5 0 0 0"
+                                                        Click="Country_Click"
+                                                        Style="{StaticResource ButtonStyle_HeaderMenu}"
+                                                        Background="#0E4689">
+                                                    <Button.Resources>
+                                                        <Style TargetType="{x:Type Border}">
+                                                            <Setter Property="CornerRadius"
+                                                                    Value="10" />
+                                                            <Setter Property="BorderThickness"
+                                                                    Value="0 0 0 0" />
+                                                            <Setter Property="BorderBrush"
+                                                                    Value="#0D7ADE" />
+                                                        </Style>
+                                                    </Button.Resources>
+                                                    <Button.Content>
+                                                        <Image Width="16"
+                                                               Height="16"
+                                                               Source="/Images/close24px.png">
+                                                        </Image>
+                                                    </Button.Content>
+                                                </Button>
+                                            </Grid>
+                                        </Border>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <WrapPanel />
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                            </ItemsControl>
+                        </ScrollViewer>
+                    </Grid>
+                </Grid>
+                <Grid Grid.Row="1"
+                      Margin="5 10 5 10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"></RowDefinition>
+                        <RowDefinition Height="2*"></RowDefinition>
+                    </Grid.RowDefinitions>
+                    <Grid Grid.Row="0">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="{DynamicResource Interested}"
+                                       FontFamily="Inter"
+                                       Margin="5"
+                                       FontWeight="Bold"
+                                       HorizontalAlignment="Left"
+                                       VerticalAlignment="Center"
+                                       Foreground="#525252"
+                                       FontSize="16">
+                            </TextBlock>
+                            <TextBlock x:Name="tbl_count_interested"
+                                       FontFamily="Inter"
+                                       Margin="5"
+                                       FontWeight="Bold"
+                                       HorizontalAlignment="Left"
+                                       VerticalAlignment="Center"
+                                       Foreground="#525252"
+                                       FontSize="16">
+
+                            </TextBlock>
+                        </StackPanel>
+                        <Image HorizontalAlignment="Right"
+                               VerticalAlignment="Center"
+                               Height="20"
+                               Width="20"
+                               PreviewMouseDown="Interested_PreviewMouseDown"
+                               Source="pack://application:,,,/Images/edit.png"></Image>
+                    </Grid>
+
+                    <Grid Grid.Row="1"
+                          x:Name="tbl_linh_vuc">
+                        <ScrollViewer Grid.Row="1"
+                                      VerticalScrollBarVisibility="Auto">
+                            <ItemsControl x:Name="ic_domain">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Border Background="#0E4689"
+                                                Width="auto"
+                                                Height="36"
+                                                BorderThickness="1"
+                                                Margin="0 0 10 10"
+                                                Padding="10"
+                                                CornerRadius="10">
+                                            <Grid>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="2*"></ColumnDefinition>
+                                                    <ColumnDefinition Width="0"></ColumnDefinition>
+                                                    <ColumnDefinition Width="0"></ColumnDefinition>
+                                                </Grid.ColumnDefinitions>
+                                                <TextBlock Foreground="White"
+                                                           Text="{Binding Name}"
+                                                           FontWeight="Bold"
+                                                           Margin="0 0 5 0"
+                                                           HorizontalAlignment="Center"
+                                                           VerticalAlignment="Center">
+
+                                                </TextBlock>
+                                                <StackPanel Grid.Column="1"
+                                                            Background="White"></StackPanel>
+                                                <Button Grid.Column="2"
+                                                        Margin="5 0 0 0"
+                                                        Click="Field_Click"
+                                                        Style="{StaticResource ButtonStyle_HeaderMenu}"
+                                                        Background="#0E4689">
+                                                    <Button.Resources>
+                                                        <Style TargetType="{x:Type Border}">
+                                                            <Setter Property="CornerRadius"
+                                                                    Value="10" />
+                                                            <Setter Property="BorderThickness"
+                                                                    Value="0 0 0 0" />
+                                                            <Setter Property="BorderBrush"
+                                                                    Value="#0D7ADE" />
+                                                        </Style>
+                                                    </Button.Resources>
+                                                    <Button.Content>
+                                                        <Image Width="16"
+                                                               Height="16"
+                                                               Source="/Images/close24px.png">
+                                                        </Image>
+                                                    </Button.Content>
+                                                </Button>
+                                            </Grid>
+                                        </Border>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <WrapPanel />
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                            </ItemsControl>
+                        </ScrollViewer>
+                    </Grid>
+                </Grid>
+                <Grid Grid.Row="2"
+                      Margin="5 10 5 10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"></RowDefinition>
+                        <RowDefinition Height="2*"></RowDefinition>
+                    </Grid.RowDefinitions>
+                    <Grid Grid.Row="0">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="{DynamicResource Status}"
+                                       Grid.Row="0"
+                                       FontFamily="Inter"
+                                       Margin="5"
+                                       FontWeight="Bold"
+                                       HorizontalAlignment="Left"
+                                       VerticalAlignment="Center"
+                                       Foreground="#525252"
+                                       FontSize="16">
+                            </TextBlock>
+                            <TextBlock x:Name="tbl_count_status"
+                                       FontFamily="Inter"
+                                       Margin="5"
+                                       FontWeight="Bold"
+                                       HorizontalAlignment="Left"
+                                       VerticalAlignment="Center"
+                                       Foreground="#525252"
+                                       FontSize="16">
+
+                            </TextBlock>
+                        </StackPanel>
+                        <Image HorizontalAlignment="Right"
+                               VerticalAlignment="Center"
+                               Height="20"
+                               Width="20"
+                               PreviewMouseDown="Status_PreviewMouseDown"
+                               Source="pack://application:,,,/Images/edit.png"></Image>
+                    </Grid>
+                    <Grid Grid.Row="1"
+                          x:Name="tbl_trang_thai">
+                        <ScrollViewer Grid.Row="1"
+                                      VerticalScrollBarVisibility="Auto">
+                            <ItemsControl x:Name="ic_product_status">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Border Background="#0E4689"
+                                                Width="auto"
+                                                Height="36"
+                                                BorderThickness="1"
+                                                Margin="0 0 10 10"
+                                                Padding="10"
+                                                CornerRadius="10">
+                                            <Grid>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="2*"></ColumnDefinition>
+                                                    <ColumnDefinition Width="0"></ColumnDefinition>
+                                                    <ColumnDefinition Width="0"></ColumnDefinition>
+                                                </Grid.ColumnDefinitions>
+                                                <TextBlock Foreground="White"
+                                                           Text="{Binding Name}"
+                                                           FontWeight="Bold"
+                                                           Margin="0 0 5 0"
+                                                           HorizontalAlignment="Center"
+                                                           VerticalAlignment="Center">
+
+                                                </TextBlock>
+                                                <StackPanel Grid.Column="1"
+                                                            Background="White"></StackPanel>
+                                                <Button Grid.Column="2"
+                                                        Click="Product_Status_Click"
+                                                        Margin="5 0 0 0"
+                                                        Style="{StaticResource ButtonStyle_HeaderMenu}"
+                                                        Background="#0E4689">
+                                                    <Button.Resources>
+                                                        <Style TargetType="{x:Type Border}">
+                                                            <Setter Property="CornerRadius"
+                                                                    Value="10" />
+                                                            <Setter Property="BorderThickness"
+                                                                    Value="0 0 0 0" />
+                                                            <Setter Property="BorderBrush"
+                                                                    Value="#0D7ADE" />
+                                                        </Style>
+                                                    </Button.Resources>
+                                                    <Button.Content>
+                                                        <Image Width="16"
+                                                               Height="16"
+                                                               Source="/Images/close24px.png">
+                                                        </Image>
+                                                    </Button.Content>
+                                                </Button>
+                                            </Grid>
+                                        </Border>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <WrapPanel />
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                            </ItemsControl>
+                        </ScrollViewer>
+                    </Grid>
+                </Grid>
+                <Grid Grid.Row="3"
+                      Margin="5 10 5 10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"></RowDefinition>
+                        <RowDefinition Height="2*"></RowDefinition>
+                        <!--<RowDefinition Height="*"></RowDefinition>-->
+                    </Grid.RowDefinitions>
+                    <TextBlock Text="{DynamicResource Scale}"
+                               Grid.Row="0"
+                               FontFamily="Inter"
+                               Margin="5"
+                               FontWeight="Bold"
+                               HorizontalAlignment="Left"
+                               VerticalAlignment="Center"
+                               Foreground="#525252"
+                               FontSize="16">
+                    </TextBlock>
+                    <Grid Grid.Row="1"
+                          x:Name="tbl_quy_mo">
+                        <ScrollViewer Grid.Row="1"
+                                      VerticalScrollBarVisibility="Hidden">
+                            <ItemsControl x:Name="ic_price">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Border  Background="#0E4689"
+                                                 Width="auto"
+                                                 Height="36"
+                                                 BorderThickness="1"
+                                                 Margin="0 0 10 10"
+                                                 Padding="10"
+                                                 CornerRadius="10">
+                                            <Grid>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="2*"></ColumnDefinition>
+                                                    <ColumnDefinition Width="0"></ColumnDefinition>
+                                                    <ColumnDefinition Width="0"></ColumnDefinition>
+                                                </Grid.ColumnDefinitions>
+                                                <TextBlock Foreground="White"
+                                                           Text="{Binding Value}"
+                                                           FontWeight="Bold"
+                                                           HorizontalAlignment="Center"
+                                                           VerticalAlignment="Stretch">
+                                                </TextBlock>
+                                                <StackPanel Grid.Column="1"
+                                                            Background="White"></StackPanel>
+                                                <Button Grid.Column="2"
+                                                        Click="Price_Click"
+                                                        Margin="5 0 0 0"
+                                                        Style="{StaticResource ButtonStyle_HeaderMenu}"
+                                                        Background="#0E4689">
+                                                    <Button.Resources>
+                                                        <Style TargetType="{x:Type Border}">
+                                                            <Setter Property="CornerRadius"
+                                                                    Value="10" />
+                                                            <Setter Property="BorderThickness"
+                                                                    Value="0 0 0 0" />
+                                                            <Setter Property="BorderBrush"
+                                                                    Value="#0D7ADE" />
+                                                        </Style>
+                                                    </Button.Resources>
+                                                    <Button.Content>
+                                                        <Image Width="16"
+                                                               Height="16"
+                                                               Source="/Images/close24px.png">
+                                                        </Image>
+                                                    </Button.Content>
+                                                </Button>
+                                            </Grid>
+                                        </Border>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <WrapPanel />
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                            </ItemsControl>
+                        </ScrollViewer>
+                    </Grid>
+                </Grid>
+                <Grid Grid.Row="4"
+                      Margin="5 10 5 10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="0.5*"></RowDefinition>
+                        <RowDefinition Height="*"></RowDefinition>
+                        <RowDefinition Height="*"></RowDefinition>
+                    </Grid.RowDefinitions>
+                    <TextBlock Text="{DynamicResource Product}"
+                               Grid.Row="0"
+                               FontFamily="Inter"
+                               Margin="5"
+                               FontWeight="Bold"
+                               HorizontalAlignment="Left"
+                               VerticalAlignment="Center"
+                               Foreground="#525252"
+                               FontSize="16">
+                    </TextBlock>
+                    <Grid Grid.Row="1">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="*"></RowDefinition>
+                            <RowDefinition Height="*"></RowDefinition>
+                            <!--<RowDefinition Height="*"></RowDefinition>-->
+                        </Grid.RowDefinitions>
+                        <TextBlock Text="{DynamicResource Size}"
+                                   Grid.Row="0"
+                                   FontFamily="Inter"
+                                   Margin="20 5 5 5"
+                                   FontWeight="Bold"
+                                   HorizontalAlignment="Left"
+                                   VerticalAlignment="Center"
+                                   Foreground="#525252"
+                                   FontSize="16"></TextBlock>
+                        <Grid Grid.Row="1"
+                              Margin="20 0 0 0"
+                              Width="auto">
+                            <ScrollViewer Grid.Row="1"
+                                          VerticalScrollBarVisibility="Hidden">
+                                <ItemsControl x:Name="ic_size">
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate>
+                                            <Border Background="#0E4689"
+                                                    Width="auto"
+                                                    Height="36"
+                                                    BorderThickness="1"
+                                                    Margin="0 0 10 10"
+                                                    Padding="10"
+                                                    CornerRadius="10">
+                                                <Grid>
+                                                    <Grid.ColumnDefinitions>
+                                                        <ColumnDefinition Width="2*"></ColumnDefinition>
+                                                        <ColumnDefinition Width="0"></ColumnDefinition>
+                                                        <ColumnDefinition Width="0"></ColumnDefinition>
+                                                    </Grid.ColumnDefinitions>
+
+                                                    <TextBlock Foreground="White"
+                                                               Text="{Binding Value}"
+                                                               FontWeight="Bold"
+                                                               HorizontalAlignment="Center"
+                                                               VerticalAlignment="Stretch" />
+
+                                                    <StackPanel Grid.Column="1"
+                                                                Background="White"></StackPanel>
+                                                    <Button Grid.Column="2"
+                                                            Click="Size_Click"
+                                                            Margin="5 0 0 0"
+                                                            Style="{StaticResource ButtonStyle_HeaderMenu}"
+                                                            Background="#0E4689">
+                                                        <Button.Resources>
+                                                            <Style TargetType="{x:Type Border}">
+                                                                <Setter Property="CornerRadius"
+                                                                        Value="10" />
+                                                                <Setter Property="BorderThickness"
+                                                                        Value="0 0 0 0" />
+                                                                <Setter Property="BorderBrush"
+                                                                        Value="#0D7ADE" />
+                                                            </Style>
+                                                        </Button.Resources>
+                                                        <Button.Content>
+                                                            <Image Width="16"
+                                                                   Height="16"
+                                                                   Source="/Images/close24px.png">
+                                                            </Image>
+                                                        </Button.Content>
+                                                    </Button>
+                                                </Grid>
+                                            </Border>
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                    <ItemsControl.ItemsPanel>
+                                        <ItemsPanelTemplate>
+                                            <WrapPanel />
+                                        </ItemsPanelTemplate>
+                                    </ItemsControl.ItemsPanel>
+                                </ItemsControl>
+                            </ScrollViewer>
+                        </Grid>
+                    </Grid>
+                    <Grid Grid.Row="2">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="*"></RowDefinition>
+                            <RowDefinition Height="*"></RowDefinition>
+                        </Grid.RowDefinitions>
+                        <TextBlock Text="{DynamicResource Technical}"
+                                   Grid.Row="0"
+                                   FontFamily="Inter"
+                                   Margin="20 5 5 5"
+                                   FontWeight="Bold"
+                                   HorizontalAlignment="Left"
+                                   VerticalAlignment="Center"
+                                   Foreground="#525252"
+                                   FontSize="16"></TextBlock>
+                        <Grid Grid.Row="1"
+                              Margin="20 0 0 0"
+                              Width="auto">
+                            <ScrollViewer Grid.Row="1"
+                                          VerticalScrollBarVisibility="Hidden">
+                                <ItemsControl x:Name="ic_technical">
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate>
+                                            <Border Background="#0E4689"
+                                                    Width="auto"
+                                                    Height="36"
+                                                    BorderThickness="1"
+                                                    Margin="0 0 10 10"
+                                                    Padding="10"
+                                                    CornerRadius="10">
+                                                <Grid>
+                                                    <Grid.ColumnDefinitions>
+                                                        <ColumnDefinition Width="2*"></ColumnDefinition>
+                                                        <ColumnDefinition Width="0"></ColumnDefinition>
+                                                        <ColumnDefinition Width="0"></ColumnDefinition>
+                                                    </Grid.ColumnDefinitions>
+
+                                                    <TextBlock Foreground="White"
+                                                               Text="{Binding Value}"
+                                                               FontWeight="Bold"
+                                                               HorizontalAlignment="Center"
+                                                               VerticalAlignment="Stretch" />
+
+                                                    <StackPanel Grid.Column="1"
+                                                                Background="White"></StackPanel>
+                                                    <Button Grid.Column="2"
+                                                            Click="Technical_Click"
+                                                            Margin="5 0 0 0"
+                                                            Style="{StaticResource ButtonStyle_HeaderMenu}"
+                                                            Background="#0E4689">
+                                                        <Button.Resources>
+                                                            <Style TargetType="{x:Type Border}">
+                                                                <Setter Property="CornerRadius"
+                                                                        Value="10" />
+                                                                <Setter Property="BorderThickness"
+                                                                        Value="0 0 0 0" />
+                                                                <Setter Property="BorderBrush"
+                                                                        Value="#0D7ADE" />
+                                                            </Style>
+                                                        </Button.Resources>
+                                                        <Button.Content>
+                                                            <Image Width="16"
+                                                                   Height="16"
+                                                                   Source="/Images/close24px.png">
+                                                            </Image>
+                                                        </Button.Content>
+                                                    </Button>
+                                                </Grid>
+                                            </Border>
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                    <ItemsControl.ItemsPanel>
+                                        <ItemsPanelTemplate>
+                                            <WrapPanel />
+                                        </ItemsPanelTemplate>
+                                    </ItemsControl.ItemsPanel>
+                                </ItemsControl>
+                            </ScrollViewer>
+                        </Grid>
+                    </Grid>
+                </Grid>
+                <Grid Grid.Row="5">
+                    <Button Margin="5"
+                            Name="btn_find"
+                            Visibility="Hidden"
+                            Width="100"
+                            Background="Blue"
+                            HorizontalAlignment="Center"
+                            Click="Find_Click"
+                            Style="{StaticResource ButtonStyle_HeaderMenu}"
+                            VerticalAlignment="Center">
+                        <Button.Resources>
+                            <Style TargetType="{x:Type Border}">
+                                <Setter Property="CornerRadius"
+                                        Value="8" />
+                            </Style>
+                        </Button.Resources>
+                        <Button.Content>
+                            <TextBlock Text="{DynamicResource Find}"
+                                       FontSize="18"
+                                       FontFamily="Inter"
+                                       HorizontalAlignment="Center"
+                                       VerticalAlignment="Center"
+                                       Foreground="White">
+                            </TextBlock>
+                        </Button.Content>
+                    </Button>
                 </Grid>
             </Grid>
+
+            <StackPanel Grid.Column="1"
+                        Width="12"
+                        Background="#ADADAD" />
+
+            <Grid Grid.Column="2">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="auto"></RowDefinition>
+                    <RowDefinition Height="*"
+                                   MinHeight="150"></RowDefinition>
+                </Grid.RowDefinitions>
+                <Grid x:Name="spLeftSearchBox"
+                      Margin="10"
+                      Grid.Row="0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="36"></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+                    <Border Height="56"
+                            Grid.Column="0"
+                            HorizontalAlignment="Stretch"
+                            CornerRadius="28"
+                            Margin="0 0 5 0"
+                            Background="#ECE6F0">
+                        <Grid Margin="3">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="56" />
+                                <ColumnDefinition Width="*"
+                                                  MinWidth="150" />
+                                <ColumnDefinition Width="56" />
+                            </Grid.ColumnDefinitions>
+                            <Image Grid.Column="0"
+                                   HorizontalAlignment="Center"
+                                   Width="30"
+                                   Height="24"
+                                   Source="pack://application:,,,/Images/icon_tab.png" />
+
+                            <TextBox Grid.Column="1"
+                                     Margin="5"
+                                     FontSize="16"
+                                     materialDesign:TextFieldAssist.DecorationVisibility="Hidden"
+                                     Height="36"
+                                     x:Name="txt_Search"
+                                     VerticalAlignment="Center"
+                                     VerticalContentAlignment="Center"
+                                     KeyDown="txt_Search_KeyDown"
+                                     PreviewKeyDown="TextBox_PreviewKeyDown"
+                                     TextChanged="TextBox_TextChanged"
+                                     Background="#ECE6F0" />
+
+                            <Image HorizontalAlignment="Center"
+                                   Width="30"
+                                   Height="24"
+                                   Grid.Column="2"
+                                   Source="pack://application:,,,/Images/icon_search.png" />
+                        </Grid>
+                    </Border>
+                    <Image Height="36"
+                           Grid.Column="1"
+                           Opacity="0.7"
+                           PreviewMouseDown="Add_Product_PreviewMouseDown"
+                           Width="36"
+                           VerticalAlignment="Center"
+                           HorizontalAlignment="Right"
+                           Source="pack://application:,,,/Images/add-product.png">
+
+                    </Image>
+                </Grid>
+
+                <Grid Margin="10"
+                      Grid.Row="1">
+                    <ScrollViewer Margin="10"
+                                  VerticalScrollBarVisibility="Visible">
+                        <ItemsControl x:Name="lv_item_product">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border BorderThickness="0 0 0 0"
+                                            Background="#E8EDFF"
+                                            Margin="5"
+                                            BorderBrush="#E8EDFF"
+                                            CornerRadius="5">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="56" />
+                                            </Grid.ColumnDefinitions>
+                                            <Grid Grid.Column="0"
+                                                  HorizontalAlignment="Stretch"
+                                                  PreviewMouseDown="Item_Product_MouseDown"
+                                                  Width="{Binding ElementName=lv_item_product,Path=ActualWidth}">
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="200" />
+                                                    <ColumnDefinition Width="*" />
+                                                </Grid.ColumnDefinitions>
+                                                <Grid Grid.Column="0">
+                                                    <Grid.RowDefinitions>
+                                                        <RowDefinition Height="2*"></RowDefinition>
+                                                        <RowDefinition Height="*"></RowDefinition>
+                                                    </Grid.RowDefinitions>
+                                                    <Grid Grid.Row="0">
+                                                        <Grid.RowDefinitions>
+                                                            <RowDefinition Height="2*"></RowDefinition>
+                                                            <RowDefinition Height="*"></RowDefinition>
+                                                        </Grid.RowDefinitions>
+                                                        <Image Grid.Row="0"
+                                                               Margin="5"
+                                                               Width="72"
+                                                               Height="72"
+                                                               Source="{Binding image}"
+                                                               Stretch="UniformToFill" />
+                                                        <Grid Grid.Row="1"
+                                                              Margin="5"
+                                                              Height="20">
+                                                            <Grid.ColumnDefinitions>
+                                                                <ColumnDefinition></ColumnDefinition>
+                                                                <ColumnDefinition></ColumnDefinition>
+                                                            </Grid.ColumnDefinitions>
+                                                            <TextBlock Text="{DynamicResource HSCode}"
+                                                                       FontSize="14"
+                                                                       Grid.Column="0"
+                                                                       VerticalAlignment="Center">
+                                                            </TextBlock>
+                                                            <TextBlock Text="{Binding hscode}"
+                                                                       x:Name="tb_hs_code"
+                                                                       FontSize="14"
+                                                                       Grid.Column="1"
+                                                                       FontWeight="Bold"
+                                                                       VerticalAlignment="Center">
+                                                            </TextBlock>
+                                                        </Grid>
+                                                    </Grid>
+                                                </Grid>
+                                                <Grid Grid.Column="1"
+                                                      MaxWidth="640">
+                                                    <Grid.RowDefinitions>
+                                                        <RowDefinition Height="1.5*"></RowDefinition>
+                                                        <RowDefinition></RowDefinition>
+                                                        <RowDefinition></RowDefinition>
+                                                        <RowDefinition></RowDefinition>
+                                                        <RowDefinition></RowDefinition>
+                                                        <RowDefinition></RowDefinition>
+                                                        <RowDefinition></RowDefinition>
+                                                    </Grid.RowDefinitions>
+                                                    <TextBlock Grid.Row="0"
+                                                               x:Name="tb_produc_name"
+                                                               Text="{Binding name}"
+                                                               FontSize="16"
+                                                               FontWeight="Bold"
+                                                               VerticalAlignment="Center"
+                                                               HorizontalAlignment="Left"
+                                                               FontStyle="Normal"
+                                                               Margin="5"
+                                                               TextWrapping="Wrap"
+                                                               FontFamily="Inter">
+                                                    </TextBlock>
+                                                    <Grid Grid.Row="2">
+                                                        <StackPanel Orientation="Horizontal">
+                                                            <TextBlock Text="{DynamicResource Price}"
+                                                                       Foreground="#5B5B5B"
+                                                                       FontSize="16"
+                                                                       Margin="5"></TextBlock>
+                                                            <TextBlock Text="{Binding price}"
+                                                                       FontSize="16"
+                                                                       Foreground="#CF7E03"
+                                                                       Margin="5"
+                                                                       FontWeight="Bold"></TextBlock>
+                                                        </StackPanel>
+                                                    </Grid>
+                                                    <Grid Grid.Row="3">
+                                                        <TextBlock Text="{Binding status}"
+                                                                   FontSize="16"
+                                                                   TextWrapping="Wrap"
+                                                                   Foreground="#111111"
+                                                                   Margin="5"></TextBlock>
+                                                    </Grid>
+                                                    <Grid Grid.Row="4">
+                                                        <StackPanel Orientation="Horizontal">
+                                                            <TextBlock Text="{Binding so_nguoi_ban}"
+                                                                       FontSize="16"
+                                                                       TextWrapping="Wrap"
+                                                                       Foreground="#111111"
+                                                                       Margin="5"></TextBlock>
+                                                            <TextBlock Text="{DynamicResource Seller}"
+                                                                       Foreground="#5B5B5B"
+                                                                       FontSize="16"
+                                                                       Margin="5"></TextBlock>
+                                                            <TextBlock Text="{Binding so_nguoi_mua}"
+                                                                       FontSize="16"
+                                                                       TextWrapping="Wrap"
+                                                                       Foreground="#111111"
+                                                                       Margin="5"></TextBlock>
+
+                                                            <TextBlock Text="{DynamicResource Buyer}"
+                                                                       Foreground="#5B5B5B"
+                                                                       FontSize="16"
+                                                                       Margin="5"></TextBlock>
+                                                            <TextBlock Text="{Binding so_giao_dich_thuc_hien}"
+                                                                       FontSize="16"
+                                                                       TextWrapping="Wrap"
+                                                                       Foreground="#111111"
+                                                                       Margin="5"></TextBlock>
+
+                                                            <TextBlock Text="{DynamicResource Transaction}"
+                                                                       Foreground="#5B5B5B"
+                                                                       FontSize="16"
+                                                                       Margin="5"></TextBlock>
+                                                        </StackPanel>
+                                                    </Grid>
+                                                    <Grid Grid.Row="5">
+                                                        <StackPanel Orientation="Horizontal">
+                                                            <TextBlock Text="{DynamicResource DateTransaction}"
+                                                                       Foreground="#5B5B5B"
+                                                                       FontSize="16"
+                                                                       Margin="5"></TextBlock>
+                                                            <TextBlock Text="{Binding ngay_giao_dich_gan_nhat}"
+                                                                       FontSize="16"
+                                                                       TextWrapping="Wrap"
+                                                                       Foreground="#111111"
+                                                                       Margin="5"></TextBlock>
+                                                        </StackPanel>
+                                                    </Grid>
+
+                                                </Grid>
+                                            </Grid>
+                                            <!--</Button.Content>
+                                            </Button>-->
+
+                                            <Image Grid.Column="1"
+                                                   Height="36"
+                                                   Width="36"
+                                                   x:Name="img_like"
+                                                   MouseDown="Save_MouseDown"
+                                                   Margin="5"
+                                                   VerticalAlignment="Bottom"
+                                                   Source="/Images/heartcircle.png"></Image>
+                                        </Grid>
+                                    </Border>
+
+
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </ScrollViewer>
+                </Grid>
+
+            </Grid>
+
+            <StackPanel Width="1"
+                        Grid.Column="3"
+                        Background="#ADADAD" />
+
+            <Grid Grid.Column="4">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="2*"></RowDefinition>
+                    <RowDefinition Height="0"></RowDefinition>
+                </Grid.RowDefinitions>
+                <Grid Grid.Row="0">
+                    <Grid>
+                        <DVC:Chart Canvas.Top="80"
+                                   Canvas.Left="10"
+                                   Name="mcChart"
+                                   Visibility="Collapsed"
+                                   Background="White">
+                            <DVC:Chart.Series>
+                                <DVC:ColumnSeries Title="{DynamicResource Weight}"
+                                                  IndependentValueBinding="{Binding Path=Key}"
+                                                  DependentValueBinding="{Binding Path=Value}">
+                                    <DVC:ColumnSeries.LegendItemStyle>
+                                        <Style TargetType="dvc:LegendItem">
+                                            <Setter Property="Visibility"
+                                                    Value="Collapsed" />
+                                        </Style>
+                                    </DVC:ColumnSeries.LegendItemStyle>
+                                    <DVC:ColumnSeries.DependentRangeAxis>
+                                        <dvc:LinearAxis Minimum="0"
+                                                        Maximum="1000000"
+                                                        Orientation="Y" />
+                                    </DVC:ColumnSeries.DependentRangeAxis>
+                                </DVC:ColumnSeries>
+                                <DVC:LineSeries Title="{DynamicResource Price}"
+                                                IndependentValueBinding="{Binding Path=Key}"
+                                                DependentValueBinding="{Binding Path=Value}">
+                                    <DVC:LineSeries.LegendItemStyle>
+                                        <Style TargetType="dvc:LegendItem">
+                                            <Setter Property="Visibility"
+                                                    Value="Collapsed" />
+                                        </Style>
+                                    </DVC:LineSeries.LegendItemStyle>
+                                    <DVC:LineSeries.DependentRangeAxis>
+                                        <dvc:LinearAxis Minimum="0"
+                                                        Maximum="1000000000"
+                                                        Orientation="Y" />
+                                    </DVC:LineSeries.DependentRangeAxis>
+                                </DVC:LineSeries>
+                            </DVC:Chart.Series>
+                        </DVC:Chart>
+                  
+
+                    </Grid>
+                </Grid>
+                <Grid Grid.Row="1">
+                    <Grid Margin="5">
+                        <ScrollViewer Margin="10"
+                                      VerticalScrollBarVisibility="Visible">
+                            <ItemsControl x:Name="lv_info_company">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Button Name="main_Search"
+                                                Background="#FFFFFF"
+                                                Margin="3"
+                                                PreviewMouseDown="Item_Company_PreviewMouseDown"
+                                                Style="{StaticResource ButtonStyle_ItemControl}">
+                                            <Button.Resources>
+                                                <Style TargetType="{x:Type Border}">
+                                                    <Setter Property="CornerRadius"
+                                                            Value="5" />
+                                                    <Setter Property="BorderThickness"
+                                                            Value="0 0 0 0" />
+                                                    <Setter Property="BorderBrush"
+                                                            Value="#0D7ADE" />
+                                                </Style>
+                                            </Button.Resources>
+                                            <Button.Content>
+                                                <Border BorderThickness="1 1 1 1"
+                                                        Background="#E0FFE9"
+                                                        Margin="5"
+                                                        BorderBrush="#E0FFE9"
+                                                        CornerRadius="5">
+                                                    <Grid Width="{Binding ElementName=lv_info_company,Path=ActualWidth}">
+                                                        <Grid.RowDefinitions>
+                                                            <RowDefinition Height="auto"></RowDefinition>
+                                                            <RowDefinition Height="auto"></RowDefinition>
+                                                            <RowDefinition></RowDefinition>
+                                                        </Grid.RowDefinitions>
+                                                        <Grid Grid.Row="0"
+                                                              Margin="5">
+                                                            <Grid.ColumnDefinitions>
+                                                                <ColumnDefinition Width="auto"></ColumnDefinition>
+                                                                <ColumnDefinition></ColumnDefinition>
+                                                            </Grid.ColumnDefinitions>
+                                                            <Image Height="72"
+                                                                   Grid.Column="0"
+                                                                   Margin="5"
+                                                                   Stretch="UniformToFill"
+                                                                   Source="pack://application:,,,/Images/company_image_default.png"
+                                                                   Width="72">
+                                                            </Image>
+                                                            <Grid Grid.Column="1"
+                                                                  Margin="5">
+                                                                <StackPanel Orientation="Vertical">
+                                                                    <TextBlock Text="{Binding ten_DN}"
+                                                                               FontWeight="Bold"
+                                                                               TextWrapping="Wrap"
+                                                                               MaxWidth="280"
+                                                                               VerticalAlignment="Center"
+                                                                               Margin="5 0 5 0"
+                                                                               LineHeight="16.94"
+                                                                               FontSize="16">
+                                                                    </TextBlock>
+                                                                    <TextBlock>
+                                                                    </TextBlock>
+                                                                </StackPanel>
+                                                            </Grid>
+                                                        </Grid>
+                                                        <Grid Grid.Row="1"
+                                                              Margin="5">
+                                                            <StackPanel Orientation="Vertical">
+                                                                <TextBlock FontSize="12"
+                                                                           Text="{Binding nganh_nghe_chinh}"
+                                                                           VerticalAlignment="Center"
+                                                                           MaxWidth="350"
+                                                                           FontStyle="Italic"
+                                                                           LineHeight="14.52"></TextBlock>
+                                                                <StackPanel Orientation="Horizontal">
+                                                                    <TextBlock Text="{Binding so_giao_dich}"
+                                                                               FontSize="16"
+                                                                               TextWrapping="Wrap"
+                                                                               Foreground="#111111"
+                                                                               Margin="5"></TextBlock>
+
+                                                                    <TextBlock Text="{DynamicResource Transaction}"
+                                                                               Foreground="#5B5B5B"
+                                                                               FontSize="16"
+                                                                               Margin="5"></TextBlock>
+                                                                </StackPanel>
+                                                                <StackPanel Orientation="Horizontal">
+                                                                    <TextBlock Text="{DynamicResource DateTransaction}"
+                                                                               Foreground="#5B5B5B"
+                                                                               FontSize="16"
+                                                                               Margin="5"></TextBlock>
+                                                                    <TextBlock Text="{Binding ngay_giao_dich_gan_nhat}"
+                                                                               FontSize="16"
+                                                                               TextWrapping="Wrap"
+                                                                               Foreground="#111111"
+                                                                               Margin="5"></TextBlock>
+
+                                                                </StackPanel>
+
+                                                            </StackPanel>
+                                                        </Grid>
+                                                        <Grid Grid.Row="2"
+                                                              Margin="5">
+                                                            <Grid>
+                                                                <Grid.RowDefinitions>
+                                                                    <RowDefinition></RowDefinition>
+                                                                    <RowDefinition></RowDefinition>
+                                                                    <RowDefinition></RowDefinition>
+                                                                    <RowDefinition></RowDefinition>
+                                                                    <!--<RowDefinition></RowDefinition>-->
+
+                                                                </Grid.RowDefinitions>
+
+                                                                <TextBlock Text="Liên Hệ"
+                                                                           Margin="5"
+                                                                           Grid.Row="0"
+                                                                           FontSize="14"
+                                                                           FontWeight="Bold"></TextBlock>
+                                                                <Grid Grid.Row="1">
+                                                                    <Grid.ColumnDefinitions>
+                                                                        <ColumnDefinition Width="auto"></ColumnDefinition>
+                                                                        <ColumnDefinition></ColumnDefinition>
+                                                                    </Grid.ColumnDefinitions>
+                                                                    <Image Source="pack://application:,,,/Images/phoneline.png"
+                                                                           Grid.Column="0"
+                                                                           Width="24"
+                                                                           Stretch="UniformToFill"
+                                                                           Height="24"
+                                                                           Margin="5">
+                                                                    </Image>
+                                                                    <TextBlock Text="{Binding dien_thoai}"
+                                                                               Foreground="#0E4689"
+                                                                               Grid.Column="1"
+                                                                               VerticalAlignment="Center"
+                                                                               FontSize="14"
+                                                                               FontWeight="Bold"
+                                                                               LineHeight="16.94">
+                                                                    </TextBlock>
+                                                                </Grid>
+                                                                <Grid Grid.Row="2">
+                                                                    <Grid.ColumnDefinitions>
+                                                                        <ColumnDefinition Width="auto"></ColumnDefinition>
+                                                                        <ColumnDefinition></ColumnDefinition>
+                                                                    </Grid.ColumnDefinitions>
+                                                                    <Image Source="pack://application:,,,/Images/location.png"
+                                                                           Grid.Column="0"
+                                                                           Width="24"
+                                                                           Stretch="UniformToFill"
+                                                                           Height="24"
+                                                                           Margin="5">
+                                                                    </Image>
+                                                                    <TextBlock Text="{Binding dia_chi}"
+                                                                               Foreground="#0E4689"
+                                                                               Grid.Column="1"
+                                                                               Margin="0 0 30 0"
+                                                                               TextWrapping="Wrap"
+                                                                               VerticalAlignment="Center"
+                                                                               FontSize="14"
+                                                                               FontWeight="Bold"
+                                                                               LineHeight="16.94">
+                                                                    </TextBlock>
+                                                                </Grid>
+                                                                <Grid Grid.Row="3">
+                                                                    <Grid.ColumnDefinitions>
+                                                                        <ColumnDefinition Width="auto"></ColumnDefinition>
+                                                                        <ColumnDefinition></ColumnDefinition>
+                                                                    </Grid.ColumnDefinitions>
+                                                                    <Image Source="pack://application:,,,/Images/operational.png"
+                                                                           Grid.Column="0"
+                                                                           Width="24"
+                                                                           Stretch="UniformToFill"
+                                                                           Height="24"
+                                                                           Margin="5">
+                                                                    </Image>
+                                                                    <TextBlock Text="{Binding tinh_trang_HD}"
+                                                                               Foreground="#0E4689"
+                                                                               Grid.Column="1"
+                                                                               VerticalAlignment="Center"
+                                                                               FontSize="14"
+                                                                               FontWeight="Bold"
+                                                                               LineHeight="16.94">
+                                                                    </TextBlock>
+                                                                </Grid>
+                                                                <!--<Grid Grid.Row="4">
+                                                                    <Grid.RowDefinitions>
+                                                                        <RowDefinition />
+                                                                    </Grid.RowDefinitions>
+                                                                    <StackPanel Grid.Row="0"
+                                                                                Orientation="Vertical">
+                                                                        <TextBlock FontSize="14"
+                                                                                   Name="tbl_Username"
+                                                                                   Foreground="#000000"
+                                                                                   Text="{Binding username}"
+                                                                                   TextWrapping="Wrap"
+                                                                                   FontWeight="Bold">
+                                                                        </TextBlock>
+                                                                        <StackPanel Orientation="Horizontal"
+                                                                                    Margin="5">
+                                                                            <Grid>
+                                                                                <Image Width="24"
+                                                                                       Height="24"
+                                                                                       Margin="0 0 5 0"
+                                                                                       Source="pack://application:,,,/Images/phoneline.png" />
+                                                                            </Grid>
+
+                                                                            <TextBlock Name="tbl_Phone"
+                                                                                       Text="{Binding phone}"
+                                                                                       TextWrapping="Wrap"
+                                                                                       Foreground="#000000"
+                                                                                       FontSize="14"
+                                                                                       FontStyle="Italic">
+                                                                            </TextBlock>
+
+                                                                        </StackPanel>
+                                                                        <StackPanel Orientation="Horizontal"
+                                                                                    Margin="5">
+                                                                            <Grid>
+                                                                                <Image Width="24"
+                                                                                       Height="24"
+                                                                                       Margin="0 0 5 0"
+                                                                                       Source="pack://application:,,,/Images/email.png" />
+                                                                             
+                                                                            </Grid>
+                                                                            <TextBlock FontSize="14"
+                                                                                       Foreground="#000000"
+                                                                                       TextWrapping="Wrap"
+                                                                                       Text="{Binding phone}"
+                                                                                       Name="tbl_Email"
+                                                                                       FontStyle="Italic">
+                                                                            </TextBlock>
+                                                                        </StackPanel>
+                                                                        <StackPanel Orientation="Horizontal"
+                                                                                    Margin="5">
+                                                                            <Grid>
+                                                                                <Image Width="24"
+                                                                                       Height="24"
+                                                                                       Margin="0 0 5 0"
+                                                                                       Source="pack://application:,,,/Images/linkedin.png" />
+                                                                        
+                                                                            </Grid>
+                                                                            <TextBlock FontSize="14"
+                                                                                       Width="300"
+                                                                                       Foreground="#000000"
+                                                                                       TextWrapping="Wrap"
+                                                                                       Text="{Binding linkedin}"
+                                                                                       Name="tbl_UrlLinkedin"
+                                                                                       PreviewMouseDown="tbl_UrlLinkedin_PreviewMouseDown"
+                                                                                       FontStyle="Italic">
+                                                                            </TextBlock>
+                                                                        </StackPanel>
+                                                                        <StackPanel Orientation="Horizontal"
+                                                                                    Margin="5">
+                                                                            <Grid>
+                                                                                <Image Width="24"
+                                                                                       Height="24"
+                                                                                       x:Name="img_website_none"
+                                                                                       Margin="0 0 5 0"
+                                                                                       Source="pack://application:,,,/Images/internet.png" />
+                                                                      
+                                                                            </Grid>
+                                                                            <TextBlock FontSize="14"
+                                                                                       TextWrapping="Wrap"
+                                                                                       Foreground="#000000"
+                                                                                       Text="{Binding website}"
+                                                                                       Name="tbl_UrlWebsite"
+                                                                                       PreviewMouseDown="tbl_UrlWebsite_PreviewMouseDown"
+                                                                                       FontStyle="Italic">
+                                                                            </TextBlock>
+                                                                        </StackPanel>
+                                                                        <TextBlock FontSize="14"
+                                                                                   TextWrapping="Wrap"
+                                                                                   Foreground="#000000"
+                                                                                   Name="tbl_OtherPhone"
+                                                                                   FontStyle="Italic">
+                                                                        </TextBlock>
+                                                                        <TextBlock FontSize="14"
+                                                                                   TextWrapping="Wrap"
+                                                                                   Foreground="#000000"
+                                                                                   Name="tbl_Address"
+                                                                                   FontStyle="Italic">
+                                                                        </TextBlock>
+                                                                    </StackPanel>
+                                                                </Grid>-->
+                                                            </Grid>
+                                                        </Grid>
+                                                    </Grid>
+                                                </Border>
+                                            </Button.Content>
+                                        </Button>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </ScrollViewer>
+                    </Grid>
+                </Grid>
+                <Grid Grid.Row="2">
+                    <StackPanel Orientation="Horizontal"
+                                Margin="5"
+                                VerticalAlignment="Center"
+                                x:Name="stp_paging"
+                                HorizontalAlignment="Left">
+                        <Border BorderThickness="1 1 1 1"
+                                Background="#E8EDFF"
+                                Margin="5"
+                                VerticalAlignment="Center"
+                                BorderBrush="#E8EDFF"
+                                CornerRadius="5">
+                            <TextBlock Text="1"
+                                       FontSize="16"
+                                       Width="36"
+                                       TextAlignment="Center"
+                                       Height="36"
+                                       TextWrapping="Wrap"
+                                       Foreground="#111111"
+                                       Margin="5"></TextBlock>
+                        </Border>
+
+                    </StackPanel>
+                </Grid>
+            </Grid>
+
         </Grid>
+        <loading:LoadingIndicator Margin="0 5 0 0"
+                                  VerticalAlignment="Center"
+                                  HorizontalAlignment="Center"
+                                  Width="56"
+                                  Height="56"
+                                  x:Name="BusyIndicator"
+                                  SpeedRatio="10"
+                                  IsActive="False"
+                                  FocusVisualStyle="{x:Null}">
+        </loading:LoadingIndicator>
+        <Border x:Name="opacityBackground"
+                Background="Black"
+                Opacity="0.6"
+                Visibility="Collapsed" />
 
     </Grid>
+
 </UserControl>
